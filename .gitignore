@@ -1,0 +1,23 @@
+# Local environments, training inputs and outputs
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+/data/
+/logs/
+/runtime_cache/
+/wandb/
+/supermimic/data/
+/supermimic/logs/
+/supermimic/runtime_cache/
+/supermimic/wandb/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.log
+*.tar.gz
+

@@ -1,0 +1,4 @@
+[submodule "mjlab_research"]
+	path = mjlab_research
+	url = https://github.com/HybridRobotics/mjlab_research.git
+
