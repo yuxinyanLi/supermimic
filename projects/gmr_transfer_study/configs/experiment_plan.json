@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "study_id": "gmr_transfer_study",
+  "question": "旧40动作Actor和World Model预训练权重是否提高新两套GMR动作的学习效率？",
+  "task_id": "SuperMimic-GenCoord-G1",
+  "training": {
+    "candidate_num_envs": 8192,
+    "actor_obs": "proprio",
+    "history_length": 10,
+    "representation": "gencoord",
+    "sampling_mode": "return",
+    "max_env_transitions": null,
+    "seeds": [
+      0
+    ],
+    "budget_status": "PENDING: 按实际8192最佳训练日志核实并锁定"
+  },
+  "success_criteria": {
+    "motion_completion_rule": null,
+    "body_error_threshold_m": null,
+    "root_error_threshold_m": null,
+    "required_success_fraction": null,
+    "status": "MUST_SET_BEFORE_TRAINING"
+  },
+  "experiments": [
+    {
+      "id": "E0",
+      "name": "zero_shot",
+      "train": false,
+      "actor_init": "baseline_40",
+      "world_model_init": "not_used",
+      "critic_init": "not_used"
+    },
+    {
+      "id": "E1",
+      "name": "scratch",
+      "train": true,
+      "actor_init": "random",
+      "world_model_init": "random",
+      "critic_init": "random"
+    },
+    {
+      "id": "E2",
+      "name": "transfer_actor_wm",
+      "train": true,
+      "actor_init": "baseline_40",
+      "world_model_init": "baseline_40",
+      "critic_init": "random"
+    }
+  ],
+  "model_state": {
+    "reuse_old_optimizer": false,
+    "reuse_old_replay_buffer": false,
+    "reuse_old_return_sampler": false,
+    "train_actor": true,
+    "train_world_model": true
+  },
+  "report_metrics": [
+    "raw_sim_steps",
+    "env_transitions",
+    "policy_update_calls",
+    "wm_update_calls",
+    "gpu_seconds",
+    "normalized_return",
+    "body_error_m",
+    "root_error_m",
+    "full_motion_success_rate",
+    "old40_return_change"
+  ]
+}

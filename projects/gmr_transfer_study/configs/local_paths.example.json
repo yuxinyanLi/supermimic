@@ -1,0 +1,9 @@
+{
+  "_help": "复制为 configs/local_paths.json 并填写真实路径；不要提交本地路径。必须使用8192环境最佳训练同一run的Actor与World Model",
+  "baseline_run_dir": null,
+  "gmr_motion_a_npz": null,
+  "gmr_motion_b_npz": null,
+  "expected_actor_sha256": null,
+  "expected_world_model_sha256": null,
+  "expected_training_num_envs": 8192
+}
