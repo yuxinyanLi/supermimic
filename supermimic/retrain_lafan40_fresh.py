@@ -34,7 +34,9 @@ REVISIONS = {
 MANIFEST_SHA = 'a9bb4465888a70ac06d9513623574d075b8178a26fc592b982b3a41883bbc03e'
 PACKAGES = {'torch': '2.15.0', 'numpy': '2.4.2', 'mujoco-core': '4.0.1',
             'mujoco-warp': '4.0.1', 'warp-lang': '1.19.0', 'wandb': '0.24.2'}
-ENVS = 4096
+DEFAULT_ENVS = 8192
+DEFAULT_ITERATIONS = 5000
+LOG_INTERVAL = 10
 SAVE_INTERVAL = 4000
 
 
@@ -111,7 +113,8 @@ def preflight(args):
     print('[CHECK] pinned source, existing environment, all 40 CSV/NPZ hashes match.',flush=True)
     print(f'[CHECK] GPU {args.gpu}: {gpu["name"]}; free {gpu["free_MiB"]:.0f} MiB; no other compute process.',flush=True)
     print(f'[CHECK] project disk free {free_gib:.1f} GiB.',flush=True)
-    print(f'[PLAN] FRESH random initialization; {args.raw_steps} RAW simulator loop steps; {ENVS} environments; seed {args.seed}.',flush=True)
+    print(f'[PLAN] FRESH random initialization; {args.raw_steps} RAW simulator loop steps; {args.num_envs} environments; seed {args.seed}.',flush=True)
+    print(f'[PLAN] Budget unit: {args.budget_unit}; {math.ceil(args.raw_steps/LOG_INTERVAL)} log blocks, interval={LOG_INTERVAL} raw steps. GPU memory fit is not tested by check.',flush=True)
     print('[PLAN] official proprio/history=10; return-based adaptive sampling; official optimizers/precision/LR; no score-based early stop.',flush=True)
     return manifest, versions, gpu
 
@@ -251,7 +254,7 @@ def train(args, manifest, versions, hardware, output):
     torch.manual_seed(args.seed);np.random.seed(args.seed);random.seed(args.seed)
     cfg=SuperMimicRunnerCfg()
     cfg.actor_obs,cfg.history_length,cfg.sampling_mode='proprio',10,'return'
-    cfg.max_iterations,cfg.log_interval,cfg.save_interval=args.raw_steps,10,SAVE_INTERVAL
+    cfg.max_iterations,cfg.log_interval,cfg.save_interval=args.raw_steps,LOG_INTERVAL,SAVE_INTERVAL
     cfg.run_name=f'lafan40_g1_fresh_fullbudget_{output.name}'
     cfg.wandb_project='supermimic_lyxy'
     cfg.wandb_run_path=None
@@ -261,7 +264,9 @@ def train(args, manifest, versions, hardware, output):
     env_cfg.commands['motion'].sampling_mode='external'
     profile={
         'task':TASK,'fresh_random_initialization':True,'loaded_checkpoint':None,
-        'seed':args.seed,'num_envs':ENVS,'raw_steps_budget':args.raw_steps,
+        'seed':args.seed,'num_envs':args.num_envs,'raw_steps_budget':args.raw_steps,
+        'requested_budget_unit':args.budget_unit,'requested_log_iterations':args.iterations,
+        'log_blocks_budget':math.ceil(args.raw_steps/LOG_INTERVAL),
         'source_log_interval_raw_steps':cfg.log_interval,'checkpoint_interval_raw_steps':SAVE_INTERVAL,
         'runner_cfg':asdict(cfg),'env_cfg':asdict(env_cfg),'revisions':REVISIONS,
         'packages':versions,'gpu_preflight':hardware,'dataset_manifest_sha256':MANIFEST_SHA,
@@ -290,7 +295,7 @@ def train(args, manifest, versions, hardware, output):
             id='fresh-'+uuid.uuid4().hex[:12],mode='offline',dir=str(output),
             config={'env_cfg':asdict(env_cfg),'runner_cfg':asdict(cfg),'fresh_retrain':profile},
             settings=wandb.Settings(symlink=False,x_disable_stats=True,console='off',save_code=False))
-        env=create_env(env_cfg,ENVS,'cuda:0')
+        env=create_env(env_cfg,args.num_envs,'cuda:0')
         configure_warning_display(env,output)
         runner=SuperMimicRunner(env,cfg,TASK,registry_name=None,device='cuda:0')
         if runner._sampler is None:
@@ -299,7 +304,7 @@ def train(args, manifest, versions, hardware, output):
         print('[OPTIMIZERS] '+', '.join(type(o).__name__ for o in
             runner.world_model_learner.optimizers+runner.policy_learner.actor_optimizers+runner.policy_learner.critic_optimizers),flush=True)
         env.reset();runner._seed_sim_history()
-        rate=ENVS/cfg.wm.num_batches/cfg.wm.batch_size/cfg.wm.horizon*cfg.replay_ratio
+        rate=args.num_envs/cfg.wm.num_batches/cfg.wm.batch_size/cfg.wm.horizon*cfg.replay_ratio
         schedule=Ratio(rate)
         print(f'[BUDGET] {args.raw_steps} raw steps; update scheduling rate={rate:.6f}; no reward-based early exit.',flush=True)
         checkpoint(torch,runner,output,counts,'fresh_initialization',np)
@@ -369,14 +374,31 @@ def train(args, manifest, versions, hardware, output):
             if run is not None:wandb.finish()
 
 
-def main():
+def parse_args(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command',choices=('check','train'))
     parser.add_argument('--gpu',type=int,default=2)
-    parser.add_argument('--raw-steps',type=int,default=320000)
+    parser.add_argument('--num-envs',type=int,default=DEFAULT_ENVS)
+    budget=parser.add_mutually_exclusive_group()
+    budget.add_argument('--iterations',type=int,
+                        help='Number of displayed log rounds; each round budgets 10 raw sampling steps (default: 5000)')
+    budget.add_argument('--raw-steps',type=int,
+                        help='Explicit raw sampling loop budget; mutually exclusive with --iterations')
     parser.add_argument('--seed',type=int,default=0)
-    args=parser.parse_args()
-    if args.gpu<0 or args.raw_steps<1:parser.error('GPU index must be nonnegative and raw steps positive')
+    args=parser.parse_args(argv)
+    if args.raw_steps is None:
+        args.iterations=DEFAULT_ITERATIONS if args.iterations is None else args.iterations
+        args.raw_steps=args.iterations*LOG_INTERVAL
+        args.budget_unit='displayed_log_iterations'
+    else:
+        args.budget_unit='raw_sampling_steps'
+    if args.gpu<0 or args.num_envs<1 or args.raw_steps<1:
+        parser.error('GPU index must be nonnegative; environment count and training budget must be positive')
+    return args
+
+
+def main():
+    args=parse_args()
     manifest,versions,hardware=preflight(args)
     if args.command=='check':
         print('[CHECK] PASS. No GPU environment, output directory or training was created.',flush=True)
@@ -385,7 +407,9 @@ def main():
     output.mkdir(parents=True,exist_ok=False)
     configure_process(output,args.gpu)
     write_json(output/'process.json',{'pid':os.getpid(),'project':str(ROOT),'physical_gpu':args.gpu,
-        'fresh':True,'raw_steps_budget':args.raw_steps,'started_local':datetime.now().isoformat()})
+        'fresh':True,'num_envs':args.num_envs,'raw_steps_budget':args.raw_steps,
+        'requested_budget_unit':args.budget_unit,'requested_log_iterations':args.iterations,
+        'started_local':datetime.now().isoformat()})
     old_out,old_err=sys.stdout,sys.stderr
     with (output/'console.log').open('x',encoding='utf-8') as console:
         sys.stdout,sys.stderr=Tee(old_out,console),Tee(old_err,console)

@@ -77,7 +77,11 @@ def preflight(run):
     if Path(sys.prefix).resolve() != (ROOT / '.venv').resolve() or sys.prefix == sys.base_prefix:
         raise RuntimeError('Use the existing project .venv/bin/python')
     run = Path(run).resolve()
-    if run.parent != (ROOT / 'logs' / TASK).resolve() or not (run / 'actor.pt').is_file():
+    allowed_run_parents = {
+        (ROOT / 'logs' / TASK).resolve(),
+        (ROOT / 'logs' / 'lafan40_retrains').resolve(),
+    }
+    if run.parent not in allowed_run_parents or not (run / 'actor.pt').is_file():
         raise RuntimeError('Expected a local G1 training directory containing actor.pt')
     for name, revision in REVISIONS.items():
         repository = ROOT if name == 'supermimic' else ROOT.parent / name

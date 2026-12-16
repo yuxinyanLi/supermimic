@@ -33,12 +33,29 @@ def main():
     # Detect a busy port before allocating a CUDA environment. Never kill it.
     with socket.socket() as probe:
         probe.bind(('127.0.0.1', args.port))
-    configure_cache()  # Its default is physical GPU 2, including older helpers.
+    configure_cache()  # Play uses physical GPU 0.
     import os
     os.environ['CUDA_VISIBLE_DEVICES'] = '2'
     output = ROOT / 'logs/lafan40_visualizations' / f'{run.name}_{datetime.now():%Y%m%d_%H%M%S_%f}'
     output.mkdir(parents=True, exist_ok=False)
     checkpoint = freeze_checkpoint(run, output)
+
+    # Freeze World Model from the SAME local training run as Actor.
+    import shutil
+    world_model_source = run / 'world_model.pt'
+    if not world_model_source.is_file() or world_model_source.stat().st_size == 0:
+        raise RuntimeError(f'Missing World Model checkpoint: {world_model_source}')
+    world_model_snapshot = output / 'world_model.pt'
+    before = world_model_source.stat()
+    shutil.copyfile(world_model_source, world_model_snapshot)
+    after = world_model_source.stat()
+    if (before.st_ino, before.st_size, before.st_mtime_ns) != (
+        after.st_ino, after.st_size, after.st_mtime_ns
+    ):
+        raise RuntimeError('World Model changed during checkpoint copy')
+    if world_model_snapshot.stat().st_size != before.st_size:
+        raise RuntimeError('World Model checkpoint copy is incomplete')
+
     write_json(output / 'session.json', {
         'checkpoint': checkpoint, 'dataset_manifest_sha256': manifest_hash,
         'physical_gpu': 2, 'num_envs': 1, 'port': args.port,
@@ -80,9 +97,20 @@ def main():
         motion_cfg.joint_position_range = (0.0, 0.0)
         motion_cfg.resampling_time_range = (1e9, 1e9)
         env_cfg.observations['actor'].enable_corruption = False
-        friction = env_cfg.events['foot_friction']
-        friction.params['ranges'] = (1.0, 1.0)
-        env_cfg.events = {'foot_friction': friction}
+        # Preserve the three training-time SimContext events.
+        env_cfg.events['foot_friction'].params['ranges'] = (1.0, 1.0)
+        env_cfg.events['base_com'].params['ranges'] = {
+            0: (0.0, 0.0),
+            1: (0.0, 0.0),
+            2: (0.0, 0.0),
+        }
+        env_cfg.events['encoder_bias'].params['bias_range'] = (0.0, 0.0)
+
+        print(
+            '[SIM CONTEXT] foot_friction(1) + '
+            'base_com(3) + encoder_bias(29) = 33',
+            flush=True,
+        )
         env = create_env(env_cfg, 1, 'cuda:0')
         options = env.unwrapped.sim.wp_model.opt
         if hasattr(mjw, 'OverflowType') and hasattr(options, 'warn_overflow'):
@@ -92,6 +120,21 @@ def main():
                     options.warn_overflow &= ~flag
             env.unwrapped.sim.create_graph()
         wm = build_world_model(cfg, env, 'cuda:0')
+
+        # Explicitly load the locally trained World Model.
+        wm_bundle = torch.load(
+            output / 'world_model.pt',
+            map_location='cuda:0',
+            weights_only=True,
+        )
+        if not isinstance(wm_bundle, dict) or not {
+            'dynamics', 'sim_context'
+        }.issubset(wm_bundle):
+            raise RuntimeError('Invalid local World Model bundle')
+        wm.load_bundle(wm_bundle)
+        del wm_bundle
+        print('[WORLD MODEL] Local training checkpoint loaded.', flush=True)
+
         actor = build_actor(cfg, wm, 'cuda:0')
         weights = torch.load(output / 'actor.pt', map_location='cpu', weights_only=True)
         if not weights or any(not torch.isfinite(value).all().item() for value in weights.values()):

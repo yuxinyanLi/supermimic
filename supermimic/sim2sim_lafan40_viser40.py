@@ -20,7 +20,7 @@ import traceback
 sys.dont_write_bytecode = True
 import sim2sim_lafan40_native as native
 
-HELPER_SHA = 'f4dc16fb6f470aeef9ecd248da19c535cce707c011e6692065a0e89aca5a8279'
+HELPER_SHA = '39e07aaa3fcb6c518f23487ce3930dc2ba1b4b367e16af31fd3b1b8a5f58c11a'
 N = 40
 METRICS = ('error_anchor_pos', 'error_anchor_rot', 'error_body_pos')
 
