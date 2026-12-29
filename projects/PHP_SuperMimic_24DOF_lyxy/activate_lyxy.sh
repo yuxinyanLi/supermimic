@@ -1,0 +1,9 @@
+export LYXY_PARKOUR_WS=/mnt/data/projects_lyxy/PHP_SuperMimic_24DOF_lyxy
+export UV_PROJECT_ENVIRONMENT="$LYXY_PARKOUR_WS/supermimic/.venv"
+export UV_CACHE_DIR="$LYXY_PARKOUR_WS/.cache/uv"
+export XDG_CACHE_HOME="$LYXY_PARKOUR_WS/.cache"
+export TORCH_HOME="$LYXY_PARKOUR_WS/.cache/torch"
+export PYTHONNOUSERSITE=1
+unset PYTHONPATH
+unset PYTHONHOME
+source "$UV_PROJECT_ENVIRONMENT/bin/activate"
