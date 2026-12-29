@@ -1,0 +1,958 @@
+{
+  "curve": {
+    "transfer(partial)": {
+      "n_frames": 1051,
+      "last_time_s": 21.0,
+      "max_before_9s": {
+        "deg": 172.24676513671875,
+        "time_s": 6.82
+      },
+      "thr_10": {
+        "first_any_s": 5.78,
+        "first_any_deg": 12.84526538848877,
+        "first_after_9s": [
+          10.58,
+          10.114672660827637
+        ],
+        "first_sustained_after_9s": [
+          10.58,
+          10.114672660827637
+        ]
+      },
+      "thr_15": {
+        "first_any_s": 5.8,
+        "first_any_deg": 17.110122680664062,
+        "first_after_9s": [
+          10.72,
+          22.719179153442383
+        ],
+        "first_sustained_after_9s": [
+          10.72,
+          22.719179153442383
+        ]
+      },
+      "thr_20": {
+        "first_any_s": 6.640000000000001,
+        "first_any_deg": 23.65996551513672,
+        "first_after_9s": [
+          10.72,
+          22.719179153442383
+        ],
+        "first_sustained_after_9s": [
+          10.72,
+          22.719179153442383
+        ]
+      },
+      "thr_30": {
+        "first_any_s": 6.66,
+        "first_any_deg": 32.411373138427734,
+        "first_after_9s": [
+          10.74,
+          31.612947463989258
+        ],
+        "first_sustained_after_9s": [
+          10.74,
+          31.612947463989258
+        ]
+      },
+      "thr_45": {
+        "first_any_s": 6.7,
+        "first_any_deg": 59.16971206665039,
+        "first_after_9s": [
+          10.8,
+          51.23032760620117
+        ],
+        "first_sustained_after_9s": [
+          10.8,
+          51.23032760620117
+        ]
+      },
+      "thr_60": {
+        "first_any_s": 6.72,
+        "first_any_deg": 77.4084701538086,
+        "first_after_9s": [
+          10.84,
+          69.55210876464844
+        ],
+        "first_sustained_after_9s": [
+          10.84,
+          69.55210876464844
+        ]
+      },
+      "thr_90": {
+        "first_any_s": 6.74,
+        "first_any_deg": 96.8504409790039,
+        "first_after_9s": [
+          10.9,
+          94.11797332763672
+        ],
+        "first_sustained_after_9s": [
+          10.9,
+          94.11797332763672
+        ]
+      },
+      "thr_120": {
+        "first_any_s": 6.78,
+        "first_any_deg": 141.21022033691406,
+        "first_after_9s": [
+          11.0,
+          129.41183471679688
+        ],
+        "first_sustained_after_9s": [
+          11.0,
+          129.41183471679688
+        ]
+      },
+      "thr_150": {
+        "first_any_s": 6.8,
+        "first_any_deg": 164.498046875,
+        "first_after_9s": [
+          11.040000000000001,
+          159.91392517089844
+        ],
+        "first_sustained_after_9s": null
+      },
+      "around_onset": {
+        "9.0": 0.618,
+        "9.1": 2.465,
+        "9.2": 3.491,
+        "9.3": 1.914,
+        "9.4": 1.822,
+        "9.5": 1.934,
+        "9.6": 2.713,
+        "9.7": 0.74,
+        "9.8": 2.26,
+        "9.9": 2.673,
+        "10.0": 2.186,
+        "10.1": 5.19,
+        "10.2": 6.524,
+        "10.3": 5.999,
+        "10.4": 6.683,
+        "10.5": 6.803,
+        "10.6": 11.295,
+        "10.7": 13.213,
+        "10.8": 51.23,
+        "10.9": 94.118,
+        "11.0": 129.412,
+        "11.1": 139.5,
+        "11.2": 13.309,
+        "11.3": 3.866,
+        "11.4": 7.582,
+        "11.5": 10.218,
+        "11.6": 19.335,
+        "11.7": 53.365,
+        "11.8": 112.812,
+        "11.9": 156.4,
+        "12.0": 110.386
+      },
+      "max_rise_per_s_win_0.1s": {
+        "speed_deg_per_s": 1022.751312255863,
+        "from": [
+          14.14,
+          61.76536560058594
+        ],
+        "to": [
+          14.24,
+          164.04049682617188
+        ]
+      },
+      "max_rise_per_s_win_0.2s": {
+        "speed_deg_per_s": 811.3869810104399,
+        "from": [
+          14.06,
+          13.130913734436035
+        ],
+        "to": [
+          14.26,
+          175.40830993652344
+        ]
+      },
+      "max_rise_per_s_win_0.5s": {
+        "speed_deg_per_s": 342.91126441955566,
+        "from": [
+          11.44,
+          6.1008710861206055
+        ],
+        "to": [
+          11.94,
+          177.55650329589844
+        ]
+      }
+    },
+    "scratch": {
+      "n_frames": 1051,
+      "last_time_s": 21.0,
+      "max_before_9s": {
+        "deg": 17.04779624938965,
+        "time_s": 5.8
+      },
+      "thr_10": {
+        "first_any_s": 5.78,
+        "first_any_deg": 12.904844284057617,
+        "first_after_9s": [
+          10.36,
+          10.192090034484863
+        ],
+        "first_sustained_after_9s": [
+          10.540000000000001,
+          11.056723594665527
+        ]
+      },
+      "thr_15": {
+        "first_any_s": 5.8,
+        "first_any_deg": 17.04779624938965,
+        "first_after_9s": [
+          10.620000000000001,
+          15.693657875061035
+        ],
+        "first_sustained_after_9s": [
+          10.74,
+          18.982717514038086
+        ]
+      },
+      "thr_20": {
+        "first_any_s": 10.76,
+        "first_any_deg": 22.24851417541504,
+        "first_after_9s": [
+          10.76,
+          22.24851417541504
+        ],
+        "first_sustained_after_9s": [
+          10.76,
+          22.24851417541504
+        ]
+      },
+      "thr_30": {
+        "first_any_s": 10.82,
+        "first_any_deg": 35.52969741821289,
+        "first_after_9s": [
+          10.82,
+          35.52969741821289
+        ],
+        "first_sustained_after_9s": [
+          10.82,
+          35.52969741821289
+        ]
+      },
+      "thr_45": {
+        "first_any_s": 10.84,
+        "first_any_deg": 45.086761474609375,
+        "first_after_9s": [
+          10.84,
+          45.086761474609375
+        ],
+        "first_sustained_after_9s": [
+          10.84,
+          45.086761474609375
+        ]
+      },
+      "thr_60": {
+        "first_any_s": 10.88,
+        "first_any_deg": 62.77932357788086,
+        "first_after_9s": [
+          10.88,
+          62.77932357788086
+        ],
+        "first_sustained_after_9s": [
+          10.88,
+          62.77932357788086
+        ]
+      },
+      "thr_90": {
+        "first_any_s": 10.98,
+        "first_any_deg": 98.91548156738281,
+        "first_after_9s": [
+          10.98,
+          98.91548156738281
+        ],
+        "first_sustained_after_9s": [
+          10.98,
+          98.91548156738281
+        ]
+      },
+      "thr_120": {
+        "first_any_s": 11.02,
+        "first_any_deg": 133.29002380371094,
+        "first_after_9s": [
+          11.02,
+          133.29002380371094
+        ],
+        "first_sustained_after_9s": [
+          11.02,
+          133.29002380371094
+        ]
+      },
+      "thr_150": {
+        "first_any_s": 11.040000000000001,
+        "first_any_deg": 151.00338745117188,
+        "first_after_9s": [
+          11.040000000000001,
+          151.00338745117188
+        ],
+        "first_sustained_after_9s": null
+      },
+      "around_onset": {
+        "9.0": 1.883,
+        "9.1": 2.036,
+        "9.2": 3.064,
+        "9.3": 1.677,
+        "9.4": 0.937,
+        "9.5": 3.164,
+        "9.6": 4.247,
+        "9.7": 1.804,
+        "9.8": 2.364,
+        "9.9": 6.422,
+        "10.0": 6.076,
+        "10.1": 9.126,
+        "10.2": 5.981,
+        "10.3": 7.378,
+        "10.4": 9.825,
+        "10.5": 7.737,
+        "10.6": 14.88,
+        "10.7": 10.79,
+        "10.8": 29.765,
+        "10.9": 69.442,
+        "11.0": 115.844,
+        "11.1": 150.281,
+        "11.2": 34.99,
+        "11.3": 16.051,
+        "11.4": 86.422,
+        "11.5": 167.635,
+        "11.6": 75.391,
+        "11.7": 18.031,
+        "11.8": 10.685,
+        "11.9": 3.958,
+        "12.0": 20.366
+      },
+      "max_rise_per_s_win_0.1s": {
+        "speed_deg_per_s": 1238.1976318359418,
+        "from": [
+          14.14,
+          53.6219482421875
+        ],
+        "to": [
+          14.24,
+          177.44171142578125
+        ]
+      },
+      "max_rise_per_s_win_0.2s": {
+        "speed_deg_per_s": 843.0648374557525,
+        "from": [
+          14.040000000000001,
+          8.828743934631348
+        ],
+        "to": [
+          14.24,
+          177.44171142578125
+        ]
+      },
+      "max_rise_per_s_win_0.5s": {
+        "speed_deg_per_s": 339.02079010009766,
+        "from": [
+          13.74,
+          7.931316375732422
+        ],
+        "to": [
+          14.24,
+          177.44171142578125
+        ]
+      }
+    }
+  },
+  "imagined": {
+    "transfer(partial)": [
+      {
+        "time_s": 4.0,
+        "native_root_ori_deg": 2.3745827674865723,
+        "ori_deg_at_step": [
+          2.651,
+          1.223,
+          1.608,
+          4.99,
+          2.073,
+          3.175
+        ],
+        "root_kernel_at_step": [
+          0.9867,
+          0.9951,
+          0.9537,
+          0.9919,
+          0.981
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 3.22347339931639e-08,
+        "root_ori_gradient_norm": 0.8716417134599773,
+        "orientation_combined_gradient_norm": 3.7367313378560025,
+        "critic_gradient_norm": 6.360616556441671,
+        "total_gradient_norm": 10.924481149758996,
+        "root_ori_reward_value": 0.2694171667098999
+      },
+      {
+        "time_s": 8.0,
+        "native_root_ori_deg": 4.272683620452881,
+        "ori_deg_at_step": [
+          1.499,
+          2.332,
+          2.241,
+          2.509,
+          3.651,
+          4.233
+        ],
+        "root_kernel_at_step": [
+          0.9957,
+          0.9905,
+          0.9881,
+          0.9749,
+          0.9665
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 1.2663914361610296e-08,
+        "root_ori_gradient_norm": 0.9709667055088673,
+        "orientation_combined_gradient_norm": 7.727863992965758,
+        "critic_gradient_norm": 10.389869640234195,
+        "total_gradient_norm": 11.987955607454836,
+        "root_ori_reward_value": 0.27125468850135803
+      },
+      {
+        "time_s": 10.0,
+        "native_root_ori_deg": 2.1864964962005615,
+        "ori_deg_at_step": [
+          4.548,
+          4.73,
+          3.423,
+          0.74,
+          4.831,
+          9.673
+        ],
+        "root_kernel_at_step": [
+          0.9614,
+          0.9779,
+          0.999,
+          0.9565,
+          0.8368
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 7.305197868845426e-08,
+        "root_ori_gradient_norm": 1.3855540689365964,
+        "orientation_combined_gradient_norm": 4.062712198607841,
+        "critic_gradient_norm": 5.031772182370983,
+        "total_gradient_norm": 7.0912618320472465,
+        "root_ori_reward_value": 0.265681654214859
+      },
+      {
+        "time_s": 10.5,
+        "native_root_ori_deg": 6.802672863006592,
+        "ori_deg_at_step": [
+          3.788,
+          4.078,
+          6.32,
+          52.682,
+          112.772,
+          93.977
+        ],
+        "root_kernel_at_step": [
+          0.973,
+          0.9268,
+          0.005073,
+          3.052e-11,
+          4.985e-08
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          0.9993,
+          0.9969,
+          0.9948
+        ],
+        "max_termination_probability": 0.0010578586952760816,
+        "root_ori_gradient_norm": 0.2941049415430982,
+        "orientation_combined_gradient_norm": 0.6538299721440116,
+        "critic_gradient_norm": 7.29042129529111,
+        "total_gradient_norm": 8.556818576477921,
+        "root_ori_reward_value": 0.10177963972091675
+      },
+      {
+        "time_s": 11.0,
+        "native_root_ori_deg": 129.41183471679688,
+        "ori_deg_at_step": [
+          135.923,
+          171.861,
+          69.573,
+          6.877,
+          4.6,
+          25.088
+        ],
+        "root_kernel_at_step": [
+          5.298e-16,
+          9.948e-05,
+          0.9139,
+          0.9605,
+          0.3017
+        ],
+        "survival_at_step": [
+          1.0,
+          0.9987,
+          0.9987,
+          0.9987,
+          0.9985
+        ],
+        "max_termination_probability": 0.0004927359987050295,
+        "root_ori_gradient_norm": 1.0137331357587724,
+        "orientation_combined_gradient_norm": 1.5642425623203606,
+        "critic_gradient_norm": 8.317900939105424,
+        "total_gradient_norm": 8.460915538673618,
+        "root_ori_reward_value": 0.1546836942434311
+      },
+      {
+        "time_s": 12.0,
+        "native_root_ori_deg": 110.38626861572266,
+        "ori_deg_at_step": [
+          95.928,
+          33.127,
+          8.077,
+          4.18,
+          3.19,
+          6.44
+        ],
+        "root_kernel_at_step": [
+          2.462e-08,
+          0.8832,
+          0.9673,
+          0.9808,
+          0.9241
+        ],
+        "survival_at_step": [
+          1.0,
+          0.9998,
+          0.9998,
+          0.9998,
+          0.9998
+        ],
+        "max_termination_probability": 0.00017003850371111184,
+        "root_ori_gradient_norm": 0.7343136965272122,
+        "orientation_combined_gradient_norm": 2.98653539069161,
+        "critic_gradient_norm": 14.769746055266351,
+        "total_gradient_norm": 22.561161935311933,
+        "root_ori_reward_value": 0.2156163454055786
+      },
+      {
+        "time_s": 15.0,
+        "native_root_ori_deg": 111.4976577758789,
+        "ori_deg_at_step": [
+          112.111,
+          86.299,
+          39.527,
+          5.208,
+          1.919,
+          5.724
+        ],
+        "root_kernel_at_step": [
+          4.052e-11,
+          0.05107,
+          0.9497,
+          0.993,
+          0.9395
+        ],
+        "survival_at_step": [
+          1.0,
+          0.9999,
+          0.9999,
+          0.9999,
+          0.9999
+        ],
+        "max_termination_probability": 4.3028405343648046e-05,
+        "root_ori_gradient_norm": 0.666085296058931,
+        "orientation_combined_gradient_norm": 2.2704067664088226,
+        "critic_gradient_norm": 11.638963300992236,
+        "total_gradient_norm": 9.26775468657678,
+        "root_ori_reward_value": 0.17398706078529358
+      },
+      {
+        "time_s": 18.0,
+        "native_root_ori_deg": 3.502448797225952,
+        "ori_deg_at_step": [
+          3.586,
+          3.065,
+          3.559,
+          9.205,
+          2.765,
+          3.447
+        ],
+        "root_kernel_at_step": [
+          0.9758,
+          0.9762,
+          0.851,
+          0.9855,
+          0.9776
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 5.103294853370244e-08,
+        "root_ori_gradient_norm": 0.5565024280910382,
+        "orientation_combined_gradient_norm": 2.027417702769347,
+        "critic_gradient_norm": 9.229173050943304,
+        "total_gradient_norm": 11.180107528849053,
+        "root_ori_reward_value": 0.26308518648147583
+      },
+      {
+        "time_s": 21.0,
+        "native_root_ori_deg": 50.15208053588867,
+        "ori_deg_at_step": [
+          49.565,
+          41.417,
+          15.941,
+          10.058,
+          10.624,
+          8.111
+        ],
+        "root_kernel_at_step": [
+          0.009305,
+          0.6165,
+          0.8248,
+          0.8066,
+          0.8823
+        ],
+        "survival_at_step": [
+          1.0,
+          0.9998,
+          0.9998,
+          0.9998,
+          0.9998
+        ],
+        "max_termination_probability": 8.35611208458431e-05,
+        "root_ori_gradient_norm": 2.628089576092606,
+        "orientation_combined_gradient_norm": 2.7765872998841186,
+        "critic_gradient_norm": 11.755938755218613,
+        "total_gradient_norm": 15.602125288876373,
+        "root_ori_reward_value": 0.17759671807289124
+      }
+    ],
+    "scratch": [
+      {
+        "time_s": 4.0,
+        "native_root_ori_deg": 3.9066882133483887,
+        "ori_deg_at_step": [
+          4.133,
+          1.713,
+          1.733,
+          5.254,
+          0.85,
+          1.569
+        ],
+        "root_kernel_at_step": [
+          0.968,
+          0.9943,
+          0.9488,
+          0.9986,
+          0.9953
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 2.2858678505599528e-08,
+        "root_ori_gradient_norm": 0.4428441440487448,
+        "orientation_combined_gradient_norm": 2.7288708979426723,
+        "critic_gradient_norm": 3.1235873866596653,
+        "total_gradient_norm": 6.111629843710265,
+        "root_ori_reward_value": 0.2690061032772064
+      },
+      {
+        "time_s": 8.0,
+        "native_root_ori_deg": 3.4497530460357666,
+        "ori_deg_at_step": [
+          1.577,
+          1.053,
+          4.477,
+          2.338,
+          2.909,
+          3.309
+        ],
+        "root_kernel_at_step": [
+          0.9953,
+          0.9626,
+          0.9896,
+          0.984,
+          0.9794
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 1.4223194177986898e-08,
+        "root_ori_gradient_norm": 0.6808421265606441,
+        "orientation_combined_gradient_norm": 3.252979961213318,
+        "critic_gradient_norm": 6.480685472557692,
+        "total_gradient_norm": 4.15615590229585,
+        "root_ori_reward_value": 0.26978379487991333
+      },
+      {
+        "time_s": 10.0,
+        "native_root_ori_deg": 6.075920104980469,
+        "ori_deg_at_step": [
+          7.57,
+          7.033,
+          8.371,
+          8.963,
+          4.387,
+          8.584
+        ],
+        "root_kernel_at_step": [
+          0.8966,
+          0.8751,
+          0.8582,
+          0.964,
+          0.8691
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 5.455646601149056e-07,
+        "root_ori_gradient_norm": 0.8391831198761853,
+        "orientation_combined_gradient_norm": 2.1198615503217106,
+        "critic_gradient_norm": 3.104819928964379,
+        "total_gradient_norm": 3.9796077311953173,
+        "root_ori_reward_value": 0.2469838708639145
+      },
+      {
+        "time_s": 10.5,
+        "native_root_ori_deg": 7.737148761749268,
+        "ori_deg_at_step": [
+          3.433,
+          6.488,
+          10.744,
+          29.635,
+          94.301,
+          119.102
+        ],
+        "root_kernel_at_step": [
+          0.9778,
+          0.8027,
+          0.1879,
+          4.438e-08,
+          1.867e-12
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          0.9999,
+          0.998,
+          0.9969
+        ],
+        "max_termination_probability": 0.0004275912942830473,
+        "root_ori_gradient_norm": 0.7243176554786274,
+        "orientation_combined_gradient_norm": 1.0418435401007693,
+        "critic_gradient_norm": 7.855111197707809,
+        "total_gradient_norm": 9.10169440457482,
+        "root_ori_reward_value": 0.11042123287916183
+      },
+      {
+        "time_s": 11.0,
+        "native_root_ori_deg": 115.84407806396484,
+        "ori_deg_at_step": [
+          123.899,
+          178.491,
+          91.32,
+          23.081,
+          161.262,
+          60.764
+        ],
+        "root_kernel_at_step": [
+          2.029e-13,
+          1.273e-07,
+          0.3627,
+          3.147e-22,
+          0.0008854
+        ],
+        "survival_at_step": [
+          1.0,
+          0.9991,
+          0.9991,
+          0.9985,
+          0.9984
+        ],
+        "max_termination_probability": 0.00025415155687369406,
+        "root_ori_gradient_norm": 0.7125625118732292,
+        "orientation_combined_gradient_norm": 1.376518409854374,
+        "critic_gradient_norm": 5.031587192392237,
+        "total_gradient_norm": 7.256695996086613,
+        "root_ori_reward_value": 0.030169354751706123
+      },
+      {
+        "time_s": 12.0,
+        "native_root_ori_deg": 20.366426467895508,
+        "ori_deg_at_step": [
+          8.814,
+          6.892,
+          2.368,
+          2.221,
+          3.202,
+          4.566
+        ],
+        "root_kernel_at_step": [
+          0.8625,
+          0.9894,
+          0.9907,
+          0.9807,
+          0.9611
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 2.739745070812205e-07,
+        "root_ori_gradient_norm": 0.36645936814643165,
+        "orientation_combined_gradient_norm": 1.1445267662091414,
+        "critic_gradient_norm": 5.2112754340988445,
+        "total_gradient_norm": 5.389396593249271,
+        "root_ori_reward_value": 0.2655732333660126
+      },
+      {
+        "time_s": 15.0,
+        "native_root_ori_deg": 59.31434631347656,
+        "ori_deg_at_step": [
+          61.249,
+          45.268,
+          13.462,
+          9.061,
+          2.489,
+          4.813
+        ],
+        "root_kernel_at_step": [
+          0.0007911,
+          0.7082,
+          0.8553,
+          0.9883,
+          0.9569
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 8.609169555029439e-08,
+        "root_ori_gradient_norm": 0.9704887786884043,
+        "orientation_combined_gradient_norm": 2.401462793798619,
+        "critic_gradient_norm": 4.818905666667228,
+        "total_gradient_norm": 7.376866233141315,
+        "root_ori_reward_value": 0.19603553414344788
+      },
+      {
+        "time_s": 18.0,
+        "native_root_ori_deg": 4.805140495300293,
+        "ori_deg_at_step": [
+          5.224,
+          6.597,
+          0.771,
+          9.151,
+          2.356,
+          2.213
+        ],
+        "root_kernel_at_step": [
+          0.9494,
+          0.9989,
+          0.8526,
+          0.9895,
+          0.9907
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_termination_probability": 7.523257750108314e-08,
+        "root_ori_gradient_norm": 0.3933847124240007,
+        "orientation_combined_gradient_norm": 2.7344358881407795,
+        "critic_gradient_norm": 5.158581895105779,
+        "total_gradient_norm": 6.09938383420013,
+        "root_ori_reward_value": 0.2622604966163635
+      },
+      {
+        "time_s": 21.0,
+        "native_root_ori_deg": 79.35997772216797,
+        "ori_deg_at_step": [
+          79.553,
+          83.47,
+          93.308,
+          117.919,
+          106.861,
+          39.927
+        ],
+        "root_kernel_at_step": [
+          5.851e-06,
+          6.327e-08,
+          3.183e-12,
+          3.615e-10,
+          0.04807
+        ],
+        "survival_at_step": [
+          1.0,
+          1.0,
+          0.9997,
+          0.9997,
+          0.9986
+        ],
+        "max_termination_probability": 0.0002601921441964805,
+        "root_ori_gradient_norm": 0.07065823784112835,
+        "orientation_combined_gradient_norm": 0.13826941334052148,
+        "critic_gradient_norm": 9.378661932493975,
+        "total_gradient_norm": 11.578754015907467,
+        "root_ori_reward_value": 0.00041538418736308813
+      }
+    ]
+  },
+  "earlier_run_consistency": {
+    "transfer(partial)": {
+      "n": 1051,
+      "n2": 1051,
+      "max_abs_diff": 2.069080352783203,
+      "same_len": true
+    },
+    "scratch": {
+      "n": 1051,
+      "n2": 1051,
+      "max_abs_diff": 2.6600966453552246,
+      "same_len": true
+    }
+  }
+}

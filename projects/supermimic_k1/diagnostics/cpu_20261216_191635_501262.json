@@ -1,0 +1,58 @@
+{
+  "stage": 1,
+  "mujoco_version": "4.0.1",
+  "model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+  "model_mass_kg": 18.714237999999998,
+  "physics_dt": 0.002,
+  "requested_seconds_per_check": 2.0,
+  "joint_names": [
+    "AAHead_yaw",
+    "Head_pitch",
+    "ALeft_Shoulder_Pitch",
+    "Left_Shoulder_Roll",
+    "Left_Elbow_Pitch",
+    "Left_Elbow_Yaw",
+    "ARight_Shoulder_Pitch",
+    "Right_Shoulder_Roll",
+    "Right_Elbow_Pitch",
+    "Right_Elbow_Yaw",
+    "Left_Hip_Pitch",
+    "Left_Hip_Roll",
+    "Left_Hip_Yaw",
+    "Left_Knee_Pitch",
+    "Left_Ankle_Pitch",
+    "Left_Ankle_Roll",
+    "Right_Hip_Pitch",
+    "Right_Hip_Roll",
+    "Right_Hip_Yaw",
+    "Right_Knee_Pitch",
+    "Right_Ankle_Pitch",
+    "Right_Ankle_Roll"
+  ],
+  "results": [
+    {
+      "mode": "root_reset_each_step_joint_diagnostic",
+      "elapsed_sim_seconds": 2.0000000000000013,
+      "reason": "duration_complete",
+      "finite": true,
+      "joint_rmse_last_half_rad": 2.475564744525217e-18,
+      "start_root_height_m": 0.8198126180931711,
+      "end_root_height_m": 0.8197733780931711,
+      "saturated_step_fraction": 0.0
+    },
+    {
+      "mode": "free_base_stance_diagnostic",
+      "elapsed_sim_seconds": 1.6320000000000012,
+      "reason": "height_or_tilt_threshold",
+      "finite": true,
+      "joint_rmse_last_half_rad": 0.07339119934165243,
+      "start_root_height_m": 0.5228126180931711,
+      "end_root_height_m": 0.32428912185806913,
+      "saturated_step_fraction": 0.0
+    }
+  ],
+  "basic_interface_passed": true,
+  "short_stance_completed": false,
+  "balance_or_training_validated": false,
+  "note": "CPU diagnostics only. No GPU, policy, learning, motion tracking or hardware validation."
+}

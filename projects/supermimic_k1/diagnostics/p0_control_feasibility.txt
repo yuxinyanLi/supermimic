@@ -1,0 +1,74 @@
+
+==== partial force_limit range 7.0 45.0
+ 0-5          peakTorqueUtil mean=0.545 max=1.000 steps>=.9: 24/249 >=.99: 15 meanRMS=0.205 maxAction=12.37
+ 5-9          peakTorqueUtil mean=0.593 max=1.000 steps>=.9: 20/200 >=.99: 11 meanRMS=0.244 maxAction=12.85
+ 9-10         peakTorqueUtil mean=0.621 max=1.000 steps>=.9: 12/ 50 >=.99:  9 meanRMS=0.228 maxAction=11.16
+ 10-10.4      peakTorqueUtil mean=0.674 max=0.830 steps>=.9:  0/ 20 >=.99:  0 meanRMS=0.236 maxAction=12.97
+ 10.4-10.68   peakTorqueUtil mean=0.603 max=0.797 steps>=.9:  0/ 14 >=.99:  0 meanRMS=0.265 maxAction=13.44
+ 10.68-11.1   peakTorqueUtil mean=0.870 max=1.000 steps>=.9: 12/ 21 >=.99:  7 meanRMS=0.339 maxAction=13.12
+ 11.1-12      peakTorqueUtil mean=0.805 max=1.000 steps>=.9: 23/ 45 >=.99: 19 meanRMS=0.330 maxAction=13.15
+ 12-14        peakTorqueUtil mean=0.706 max=1.000 steps>=.9: 15/100 >=.99:  8 meanRMS=0.272 maxAction=12.26
+ 14-15.2      peakTorqueUtil mean=0.798 max=1.000 steps>=.9: 24/ 60 >=.99: 16 meanRMS=0.294 maxAction=13.57
+ 15.2-21      peakTorqueUtil mean=0.774 max=1.000 steps>=.9:122/290 >=.99: 92 meanRMS=0.284 maxAction=13.88
+ 21-24.72     peakTorqueUtil mean=0.505 max=1.000 steps>=.9: 22/186 >=.99: 12 meanRMS=0.182 maxAction=15.01
+ top torque times: [(13.66, 1.0, 'Right_Hip_Yaw'), (13.64, 1.0, 'Right_Hip_Yaw'), (1.02, 1.0, 'Right_Hip_Roll'), (11.82, 1.0, 'Right_Knee_Pitch'), (11.86, 1.0, 'Right_Hip_Pitch'), (11.84, 1.0, 'Right_Hip_Pitch'), (11.88, 1.0, 'Right_Hip_Pitch'), (11.9, 1.0, 'Right_Hip_Pitch')]
+ selected timeline: t actionRMS actionMax torqueMaxUtil joint torqueRMSutil targetRefRMSE qvelRefRMSE
+  4.00 aRMS=2.692 aMax=6.781 tauUtil=0.933 Right_Hip_Roll         tauRMS=0.352 tgtRef=0.763 qvRef=2.046
+  8.00 aRMS=2.335 aMax=5.446 tauUtil=0.613 Left_Ankle_Pitch       tauRMS=0.237 tgtRef=0.689 qvRef=1.420
+  9.00 aRMS=4.578 aMax=11.068 tauUtil=0.365 Left_Knee_Pitch        tauRMS=0.154 tgtRef=0.311 qvRef=0.561
+  9.50 aRMS=1.899 aMax=5.424 tauUtil=1.000 Left_Ankle_Pitch       tauRMS=0.261 tgtRef=0.278 qvRef=0.899
+  10.00 aRMS=2.824 aMax=9.464 tauUtil=0.618 Left_Ankle_Pitch       tauRMS=0.201 tgtRef=0.184 qvRef=1.095
+  10.20 aRMS=4.187 aMax=11.690 tauUtil=0.526 Left_Ankle_Pitch       tauRMS=0.222 tgtRef=0.651 qvRef=1.188
+  10.40 aRMS=4.624 aMax=13.196 tauUtil=0.797 Left_Knee_Pitch        tauRMS=0.255 tgtRef=0.713 qvRef=0.567
+  10.50 aRMS=4.299 aMax=13.030 tauUtil=0.626 Right_Ankle_Pitch      tauRMS=0.296 tgtRef=0.689 qvRef=1.432
+  10.60 aRMS=4.169 aMax=10.764 tauUtil=0.487 Left_Hip_Yaw           tauRMS=0.218 tgtRef=0.410 qvRef=1.162
+  10.64 aRMS=4.144 aMax=9.065 tauUtil=0.520 ARight_Shoulder_Pitch  tauRMS=0.264 tgtRef=0.448 qvRef=1.946
+  10.68 aRMS=4.247 aMax=10.689 tauUtil=0.725 ALeft_Shoulder_Pitch   tauRMS=0.309 tgtRef=0.667 qvRef=2.997
+  10.70 aRMS=4.359 aMax=11.688 tauUtil=1.000 Left_Elbow_Yaw         tauRMS=0.426 tgtRef=0.804 qvRef=4.528
+  10.72 aRMS=4.443 aMax=12.304 tauUtil=0.938 Left_Elbow_Yaw         tauRMS=0.433 tgtRef=0.944 qvRef=5.085
+  10.76 aRMS=4.336 aMax=12.927 tauUtil=0.684 Left_Hip_Pitch         tauRMS=0.290 tgtRef=1.154 qvRef=4.434
+  10.80 aRMS=3.962 aMax=13.088 tauUtil=0.600 ARight_Shoulder_Pitch  tauRMS=0.265 tgtRef=1.269 qvRef=3.794
+  10.88 aRMS=3.219 aMax=11.008 tauUtil=0.855 Right_Knee_Pitch       tauRMS=0.341 tgtRef=1.263 qvRef=3.749
+  10.96 aRMS=2.717 aMax=7.962 tauUtil=1.000 Right_Hip_Pitch        tauRMS=0.345 tgtRef=1.126 qvRef=3.073
+  11.04 aRMS=2.397 aMax=7.953 tauUtil=0.982 Right_Hip_Pitch        tauRMS=0.353 tgtRef=0.797 qvRef=3.307
+  11.12 aRMS=2.462 aMax=7.716 tauUtil=0.688 ARight_Shoulder_Pitch  tauRMS=0.292 tgtRef=0.639 qvRef=5.189
+  11.20 aRMS=3.386 aMax=7.932 tauUtil=0.978 Right_Hip_Pitch        tauRMS=0.443 tgtRef=0.921 qvRef=4.000
+  11.50 aRMS=3.899 aMax=8.535 tauUtil=0.625 ALeft_Shoulder_Pitch   tauRMS=0.290 tgtRef=0.483 qvRef=2.783
+  12.00 aRMS=3.057 aMax=7.592 tauUtil=0.711 Right_Hip_Pitch        tauRMS=0.299 tgtRef=0.537 qvRef=5.698
+
+==== scratch force_limit range 7.0 45.0
+ 0-5          peakTorqueUtil mean=0.557 max=1.000 steps>=.9: 26/249 >=.99: 12 meanRMS=0.207 maxAction=12.26
+ 5-9          peakTorqueUtil mean=0.617 max=1.000 steps>=.9: 20/200 >=.99: 13 meanRMS=0.237 maxAction=12.67
+ 9-10         peakTorqueUtil mean=0.537 max=1.000 steps>=.9:  9/ 50 >=.99:  7 meanRMS=0.200 maxAction=11.59
+ 10-10.4      peakTorqueUtil mean=0.651 max=0.899 steps>=.9:  0/ 20 >=.99:  0 meanRMS=0.226 maxAction=12.53
+ 10.4-10.68   peakTorqueUtil mean=0.754 max=0.905 steps>=.9:  1/ 14 >=.99:  0 meanRMS=0.289 maxAction=12.80
+ 10.68-11.1   peakTorqueUtil mean=0.825 max=1.000 steps>=.9: 11/ 21 >=.99:  7 meanRMS=0.305 maxAction=13.75
+ 11.1-12      peakTorqueUtil mean=0.844 max=1.000 steps>=.9: 25/ 45 >=.99: 20 meanRMS=0.377 maxAction=15.01
+ 12-14        peakTorqueUtil mean=0.718 max=1.000 steps>=.9: 28/100 >=.99: 16 meanRMS=0.269 maxAction=13.99
+ 14-15.2      peakTorqueUtil mean=0.895 max=1.000 steps>=.9: 34/ 60 >=.99: 20 meanRMS=0.319 maxAction=13.59
+ 15.2-21      peakTorqueUtil mean=0.760 max=1.000 steps>=.9:110/290 >=.99: 82 meanRMS=0.278 maxAction=13.76
+ 21-24.72     peakTorqueUtil mean=0.529 max=1.000 steps>=.9: 29/186 >=.99: 18 meanRMS=0.195 maxAction=13.48
+ top torque times: [(16.42, 1.0, 'Right_Elbow_Yaw'), (16.44, 1.0, 'Right_Elbow_Yaw'), (16.46, 1.0, 'Right_Elbow_Yaw'), (16.28, 1.0, 'Right_Hip_Yaw'), (15.36, 1.0, 'Left_Shoulder_Roll'), (15.42, 1.0, 'Left_Elbow_Yaw'), (15.4, 1.0, 'Left_Elbow_Yaw'), (15.38, 1.0, 'Left_Elbow_Yaw')]
+ selected timeline: t actionRMS actionMax torqueMaxUtil joint torqueRMSutil targetRefRMSE qvelRefRMSE
+  4.00 aRMS=2.730 aMax=7.212 tauUtil=0.910 Right_Hip_Roll         tauRMS=0.351 tgtRef=0.773 qvRef=2.158
+  8.00 aRMS=2.366 aMax=5.662 tauUtil=0.659 Left_Ankle_Pitch       tauRMS=0.239 tgtRef=0.695 qvRef=1.615
+  9.00 aRMS=4.579 aMax=11.436 tauUtil=0.383 Left_Knee_Pitch        tauRMS=0.155 tgtRef=0.306 qvRef=0.538
+  9.50 aRMS=1.962 aMax=5.467 tauUtil=1.000 Left_Ankle_Pitch       tauRMS=0.265 tgtRef=0.292 qvRef=0.874
+  10.00 aRMS=2.887 aMax=9.626 tauUtil=0.707 Left_Ankle_Pitch       tauRMS=0.260 tgtRef=0.213 qvRef=1.336
+  10.20 aRMS=4.146 aMax=11.515 tauUtil=0.520 ARight_Shoulder_Pitch  tauRMS=0.205 tgtRef=0.637 qvRef=1.224
+  10.40 aRMS=4.518 aMax=12.710 tauUtil=0.771 Left_Knee_Pitch        tauRMS=0.248 tgtRef=0.720 qvRef=0.810
+  10.50 aRMS=4.234 aMax=12.325 tauUtil=0.776 Right_Ankle_Pitch      tauRMS=0.300 tgtRef=0.704 qvRef=1.452
+  10.60 aRMS=3.934 aMax=10.621 tauUtil=0.800 Left_Hip_Yaw           tauRMS=0.314 tgtRef=0.439 qvRef=1.461
+  10.64 aRMS=3.988 aMax=10.174 tauUtil=0.865 Left_Hip_Yaw           tauRMS=0.333 tgtRef=0.404 qvRef=2.399
+  10.68 aRMS=4.112 aMax=9.962 tauUtil=0.679 ALeft_Shoulder_Pitch   tauRMS=0.287 tgtRef=0.505 qvRef=3.557
+  10.70 aRMS=4.188 aMax=10.475 tauUtil=0.674 ALeft_Shoulder_Pitch   tauRMS=0.298 tgtRef=0.600 qvRef=3.700
+  10.72 aRMS=4.283 aMax=11.395 tauUtil=0.747 ARight_Shoulder_Pitch  tauRMS=0.353 tgtRef=0.706 qvRef=4.589
+  10.76 aRMS=4.444 aMax=13.020 tauUtil=0.901 Right_Elbow_Yaw        tauRMS=0.307 tgtRef=0.945 qvRef=4.368
+  10.80 aRMS=4.290 aMax=13.753 tauUtil=0.500 ARight_Shoulder_Pitch  tauRMS=0.177 tgtRef=1.124 qvRef=4.240
+  10.88 aRMS=3.682 aMax=12.295 tauUtil=1.000 Left_Knee_Pitch        tauRMS=0.298 tgtRef=1.200 qvRef=4.038
+  10.96 aRMS=3.203 aMax=8.960 tauUtil=1.000 Left_Hip_Pitch         tauRMS=0.375 tgtRef=1.086 qvRef=2.319
+  11.04 aRMS=2.885 aMax=10.512 tauUtil=0.861 Left_Hip_Pitch         tauRMS=0.334 tgtRef=0.742 qvRef=3.832
+  11.12 aRMS=2.954 aMax=9.759 tauUtil=0.613 ARight_Shoulder_Pitch  tauRMS=0.249 tgtRef=0.575 qvRef=4.778
+  11.20 aRMS=3.717 aMax=9.652 tauUtil=0.703 Left_Hip_Pitch         tauRMS=0.351 tgtRef=0.760 qvRef=5.161
+  11.50 aRMS=4.567 aMax=15.011 tauUtil=0.935 Left_Hip_Roll          tauRMS=0.367 tgtRef=0.970 qvRef=3.354
+  12.00 aRMS=4.748 aMax=13.816 tauUtil=0.982 ARight_Shoulder_Pitch  tauRMS=0.358 tgtRef=0.353 qvRef=2.757

@@ -1,0 +1,22 @@
+{
+  "init_mode": "k1_full_checkpoint_weight_only",
+  "init_checkpoint": "/mnt/data/code_lyxy2/projects/supermimic_k1/runs/backflip_train_20261222_191529_647391/checkpoints/raw_000048000",
+  "loaded_hashes": {
+    "actor_sha256": "dfb422bea1432a57e202f83d5b0072cca4c9afca6f07555b37ff48d3e61c5265",
+    "world_model_sha256": "65681a850c3050a9b35b0d100f45962fe045720c8573c0fd604b24089e88723f",
+    "critic_sha256": "f140a54422fd72fc89f2be40de136fc4a3c698c4da14e5aa5b76e59536573238"
+  },
+  "rescue_sigma": 1.6,
+  "rescue_alpha": 16.0,
+  "sim_context_values_equal_fresh_init": true,
+  "transfer": [
+    {
+      "component": "full_k1_checkpoint",
+      "path": "/mnt/data/code_lyxy2/projects/supermimic_k1/runs/backflip_train_20261222_191529_647391/checkpoints/raw_000048000",
+      "actor_sha256": "dfb422bea1432a57e202f83d5b0072cca4c9afca6f07555b37ff48d3e61c5265",
+      "world_model_sha256": "65681a850c3050a9b35b0d100f45962fe045720c8573c0fd604b24089e88723f",
+      "critic_sha256": "f140a54422fd72fc89f2be40de136fc4a3c698c4da14e5aa5b76e59536573238"
+    }
+  ],
+  "optimizers_replay_sampler": "fresh"
+}

@@ -1,0 +1,24 @@
+
+==== partial policy target outside joint range
+ 0-5          steps any over:108/249 maxOvershootRad=0.978
+ 5-9          steps any over:152/200 maxOvershootRad=1.336
+ 9-10         steps any over: 24/ 50 maxOvershootRad=0.847
+ 10-10.4      steps any over:  9/ 20 maxOvershootRad=0.224
+ 10.4-10.68   steps any over: 14/ 14 maxOvershootRad=0.731
+ 10.68-11.1   steps any over: 21/ 21 maxOvershootRad=1.333
+ 11.1-12      steps any over: 42/ 45 maxOvershootRad=1.596
+ 0-10         steps any over:284/499 maxOvershootRad=1.336
+ per-joint count >range: [('Left_Elbow_Yaw', 316, 2.41), ('Right_Elbow_Yaw', 249, 1.82), ('Head_pitch', 244, 0.71), ('ALeft_Shoulder_Pitch', 189, 2.53), ('Left_Shoulder_Roll', 185, 1.6), ('ARight_Shoulder_Pitch', 179, 1.84), ('Right_Shoulder_Roll', 166, 1.16), ('Right_Ankle_Roll', 160, 0.12), ('AAHead_yaw', 142, 0.97), ('Left_Elbow_Pitch', 100, 1.24)]
+ mean abs(q-target) per window: 0-5:0.269 5-9:0.353 9-10:0.281 10-10.4:0.302 10.4-10.68:0.393 10.68-11.1:0.458
+
+==== scratch policy target outside joint range
+ 0-5          steps any over:109/249 maxOvershootRad=0.937
+ 5-9          steps any over:156/200 maxOvershootRad=1.317
+ 9-10         steps any over: 27/ 50 maxOvershootRad=0.756
+ 10-10.4      steps any over: 11/ 20 maxOvershootRad=0.247
+ 10.4-10.68   steps any over: 14/ 14 maxOvershootRad=0.660
+ 10.68-11.1   steps any over: 10/ 21 maxOvershootRad=0.335
+ 11.1-12      steps any over: 45/ 45 maxOvershootRad=2.500
+ 0-10         steps any over:292/499 maxOvershootRad=1.317
+ per-joint count >range: [('Left_Elbow_Yaw', 292, 2.73), ('Right_Elbow_Yaw', 280, 2.29), ('Head_pitch', 261, 0.46), ('ARight_Shoulder_Pitch', 213, 1.78), ('Left_Shoulder_Roll', 198, 2.5), ('Right_Shoulder_Roll', 166, 1.97), ('AAHead_yaw', 159, 1.08), ('Right_Ankle_Roll', 146, 0.12), ('ALeft_Shoulder_Pitch', 133, 2.01), ('Left_Elbow_Pitch', 120, 1.47)]
+ mean abs(q-target) per window: 0-5:0.269 5-9:0.348 9-10:0.264 10-10.4:0.296 10.4-10.68:0.404 10.68-11.1:0.335

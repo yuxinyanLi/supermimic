@@ -1,0 +1,16 @@
+{
+  "test": "physically_fixed_trunk_with_gravity_and_initial_joint_offsets",
+  "nq": 22,
+  "nv": 22,
+  "seconds": 2.0000000000000013,
+  "joint_rmse_last_half_rad": 0.020997446887973985,
+  "saturated_step_fraction": 0.0,
+  "finite": true,
+  "gravity": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "supersedes": "root_reset_each_step_joint_diagnostic",
+  "note": "Nonzero steady error is expected for PD under gravity without gravity feedforward; no balance claim."
+}

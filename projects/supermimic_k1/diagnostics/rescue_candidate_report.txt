@@ -1,0 +1,58 @@
+
+=== partial: reward_rescue_partial_85_14_v11_20261224_200323_014329, 13 samples
+ sigma alpha | meanBaseCos meanCandCos meanDelta  #imp>0.02 #hurt<-0.02 worstDelta meanNormRatio
+  0.8  0.10 |     -0.032     -0.031    +0.001         0           0     -0.000         1.00
+  0.8  0.25 |     -0.032     -0.029    +0.003         0           0     -0.000         1.00
+  0.8  0.50 |     -0.032     -0.025    +0.007         0           0     -0.000         1.00
+  0.8  1.00 |     -0.032     -0.018    +0.014         4           0     -0.001         1.00
+  1.0  0.10 |     -0.032     -0.030    +0.002         0           0     +0.001         1.00
+  1.0  0.25 |     -0.032     -0.028    +0.005         0           0     +0.002         1.00
+  1.0  0.50 |     -0.032     -0.023    +0.009         0           0     +0.005         1.00
+  1.0  1.00 |     -0.032     -0.014    +0.018         3           0     +0.009         1.00
+  1.2  0.10 |     -0.032     -0.030    +0.002         0           0     +0.001         1.00
+  1.2  0.25 |     -0.032     -0.027    +0.006         0           0     +0.002         1.00
+  1.2  0.50 |     -0.032     -0.021    +0.011         0           0     +0.005         1.00
+  1.2  1.00 |     -0.032     -0.010    +0.022         9           0     +0.009         1.00
+  1.6  0.10 |     -0.032     -0.030    +0.003         0           0     +0.001         1.00
+  1.6  0.25 |     -0.032     -0.026    +0.006         0           0     +0.001         1.00
+  1.6  0.50 |     -0.032     -0.019    +0.013         0           0     +0.003         1.00
+  1.6  1.00 |     -0.032     -0.006    +0.026         9           0     +0.005         1.00
+
+=== scratch: reward_rescue_scratch_85_14_v11_20261224_200748_508573, 13 samples
+ sigma alpha | meanBaseCos meanCandCos meanDelta  #imp>0.02 #hurt<-0.02 worstDelta meanNormRatio
+  0.8  0.10 |     +0.253     +0.259    +0.006         0           0     +0.001         1.00
+  0.8  0.25 |     +0.253     +0.268    +0.015         3           0     +0.002         1.00
+  0.8  0.50 |     +0.253     +0.282    +0.030        11           0     +0.003         1.01
+  0.8  1.00 |     +0.253     +0.311    +0.058        12           0     +0.006         1.02
+  1.0  0.10 |     +0.253     +0.259    +0.006         0           0     +0.000         1.00
+  1.0  0.25 |     +0.253     +0.268    +0.015         3           0     +0.001         1.00
+  1.0  0.50 |     +0.253     +0.282    +0.030        11           0     +0.002         1.01
+  1.0  1.00 |     +0.253     +0.311    +0.059        12           0     +0.004         1.02
+  1.2  0.10 |     +0.253     +0.259    +0.006         0           0     +0.000         1.00
+  1.2  0.25 |     +0.253     +0.267    +0.015         3           0     +0.001         1.00
+  1.2  0.50 |     +0.253     +0.282    +0.029        11           0     +0.001         1.01
+  1.2  1.00 |     +0.253     +0.310    +0.057        12           0     +0.003         1.02
+  1.6  0.10 |     +0.253     +0.258    +0.005         0           0     +0.000         1.00
+  1.6  0.25 |     +0.253     +0.265    +0.013         1           0     +0.000         1.00
+  1.6  0.50 |     +0.253     +0.278    +0.025        11           0     +0.001         1.01
+  1.6  1.00 |     +0.253     +0.303    +0.050        12           0     +0.002         1.02
+
+=== pooled ranking by mean delta cosine across both groups
+sigma=1.2 alpha=1.0: meanDelta=+0.040 meanCand=+0.150 improved>0.02=21/26 hurt<-0.02=0 normRatio=1.01 extraCos=+0.843
+sigma=1.0 alpha=1.0: meanDelta=+0.039 meanCand=+0.149 improved>0.02=15/26 hurt<-0.02=0 normRatio=1.01 extraCos=+0.743
+sigma=1.6 alpha=1.0: meanDelta=+0.038 meanCand=+0.148 improved>0.02=21/26 hurt<-0.02=0 normRatio=1.01 extraCos=+0.940
+sigma=0.8 alpha=1.0: meanDelta=+0.036 meanCand=+0.146 improved>0.02=16/26 hurt<-0.02=0 normRatio=1.01 extraCos=+0.616
+sigma=1.2 alpha=0.5: meanDelta=+0.020 meanCand=+0.130 improved>0.02=11/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.843
+sigma=1.0 alpha=0.5: meanDelta=+0.019 meanCand=+0.130 improved>0.02=11/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.743
+sigma=1.6 alpha=0.5: meanDelta=+0.019 meanCand=+0.129 improved>0.02=11/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.940
+sigma=0.8 alpha=0.5: meanDelta=+0.018 meanCand=+0.129 improved>0.02=11/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.616
+sigma=1.2 alpha=0.25: meanDelta=+0.010 meanCand=+0.120 improved>0.02=3/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.843
+sigma=1.0 alpha=0.25: meanDelta=+0.010 meanCand=+0.120 improved>0.02=3/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.743
+sigma=1.6 alpha=0.25: meanDelta=+0.010 meanCand=+0.120 improved>0.02=1/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.940
+sigma=0.8 alpha=0.25: meanDelta=+0.009 meanCand=+0.119 improved>0.02=3/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.616
+sigma=1.2 alpha=0.1: meanDelta=+0.004 meanCand=+0.114 improved>0.02=0/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.843
+sigma=1.0 alpha=0.1: meanDelta=+0.004 meanCand=+0.114 improved>0.02=0/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.743
+sigma=1.6 alpha=0.1: meanDelta=+0.004 meanCand=+0.114 improved>0.02=0/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.940
+sigma=0.8 alpha=0.1: meanDelta=+0.004 meanCand=+0.114 improved>0.02=0/26 hurt<-0.02=0 normRatio=1.00 extraCos=+0.616
+
+[SAVED] /mnt/data/code_lyxy2/projects/supermimic_k1/diagnostics/rescue_candidate_summary.json /mnt/data/code_lyxy2/projects/supermimic_k1/diagnostics/rescue_candidate_summary.csv

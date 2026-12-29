@@ -1,0 +1,25 @@
+{
+  "name": "restart_control",
+  "alpha": 1e-30,
+  "returncode": 0,
+  "started_unix": 1798121688.4831383,
+  "finished_unix": 1798122904.6468072,
+  "wall_seconds": 1216.1636695861816,
+  "log": "/mnt/data/code_lyxy2/projects/supermimic_k1/diagnostics/pilot_restart_control.log",
+  "cmd": [
+    "/mnt/data/code_lyxy2/supermimic_ws/supermimic/.venv/bin/python",
+    "-u",
+    "tools/k1_backflip_rescue_trial1.py",
+    "train",
+    "--gpu",
+    "1",
+    "--init-checkpoint",
+    "runs/backflip_train_20261222_191529_647391/checkpoints/raw_000048000",
+    "--rescue-sigma",
+    "1.6",
+    "--raw-steps",
+    "2000",
+    "--rescue-alpha",
+    "1e-30"
+  ]
+}

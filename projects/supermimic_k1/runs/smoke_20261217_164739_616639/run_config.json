@@ -1,0 +1,19 @@
+{
+  "robot": "K1 / GMR serial variant",
+  "source_revisions": {
+    "supermimic": "5fb92297ab4fe3d86629d9f0c635334791bb0d5f",
+    "mjlab_research": "379c55e88b1dec73f93943e524a879b2ebbf45c5"
+  },
+  "model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+  "motion_file": "/mnt/data/code_lyxy2/projects/supermimic_k1/data/synthetic_standing_50fps.npz",
+  "motion_sha256": "ba0190e0887bf2a45d8d232b77fe365c7123605036e9fe73869d9f215033c9e5",
+  "seed": 0,
+  "num_envs": 2,
+  "raw_steps_budget": 1000,
+  "actor_obs": "proprio",
+  "history_length": 10,
+  "sampling_mode": "return",
+  "loaded_components": [],
+  "wandb_mode": "offline",
+  "script_sha256": "7d497eb96899ecf744649a3da6a86cb5fdff221edcd5ba0ea832db5eb8720fb5"
+}

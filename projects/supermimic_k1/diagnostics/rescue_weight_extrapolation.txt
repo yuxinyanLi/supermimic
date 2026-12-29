@@ -1,0 +1,68 @@
+reconstruction max abs error 4.92768645332653e-10
+
+=== sigma 0.8 predicted from saved gradient geometry
+ alpha meanCand meanDelta improved>0.02 hurt normRatio  (meanBase fixed)
+   1.0   +0.146   +0.036       16     0   1.01
+   2.0   +0.180   +0.070       20     0   1.02
+   4.0   +0.241   +0.131       23     0   1.06
+   8.0   +0.335   +0.225       25     0   1.17
+  16.0   +0.449   +0.338       25     0   1.47
+  32.0   +0.547   +0.437       25     0   2.25
+
+=== sigma 1.0 predicted from saved gradient geometry
+ alpha meanCand meanDelta improved>0.02 hurt normRatio  (meanBase fixed)
+   1.0   +0.149   +0.039       15     0   1.01
+   2.0   +0.185   +0.075       24     0   1.02
+   4.0   +0.251   +0.141       25     0   1.05
+   8.0   +0.357   +0.247       26     0   1.15
+  16.0   +0.495   +0.385       26     0   1.42
+  32.0   +0.629   +0.519       26     0   2.11
+
+=== sigma 1.2 predicted from saved gradient geometry
+ alpha meanCand meanDelta improved>0.02 hurt normRatio  (meanBase fixed)
+   1.0   +0.150   +0.040       21     0   1.01
+   2.0   +0.188   +0.078       24     0   1.02
+   4.0   +0.257   +0.147       25     0   1.05
+   8.0   +0.372   +0.261       25     0   1.13
+  16.0   +0.529   +0.419       26     0   1.38
+  32.0   +0.691   +0.581       26     0   2.01
+
+=== sigma 1.6 predicted from saved gradient geometry
+ alpha meanCand meanDelta improved>0.02 hurt normRatio  (meanBase fixed)
+   1.0   +0.148   +0.038       21     0   1.01
+   2.0   +0.185   +0.075       24     0   1.01
+   4.0   +0.254   +0.144       25     0   1.04
+   8.0   +0.374   +0.263       25     0   1.10
+  16.0   +0.549   +0.439       26     0   1.30
+  32.0   +0.739   +0.629       26     0   1.83
+meanBase all 0.1102505073976279
+
+== partial sigma1.2 alpha=4 and8 per-time predicted cosine
+  9.80 pose   2.26 base+0.467 a4+0.503 a8+0.537
+ 10.40 pose   6.68 base+0.619 a4+0.671 a8+0.716
+ 10.50 pose   6.80 base-0.137 a4+0.003 a8+0.141
+ 10.60 pose  11.30 base-0.253 a4-0.162 a8-0.066
+ 10.64 pose  12.46 base-0.331 a4-0.245 a8-0.153
+ 10.68 pose  10.49 base-0.143 a4-0.031 a8+0.085
+ 10.70 pose  13.21 base-0.125 a4-0.008 a8+0.111
+ 10.72 pose  22.72 base-0.098 a4-0.025 a8+0.047
+ 10.76 pose  38.48 base-0.167 a4-0.082 a8+0.006
+ 10.80 pose  51.23 base-0.156 a4-0.068 a8+0.022
+ 10.90 pose  94.12 base-0.128 a4-0.042 a8+0.045
+ 11.00 pose 129.41 base+0.069 a4+0.126 a8+0.181
+ 11.20 pose  13.31 base-0.036 a4+0.114 a8+0.255
+
+== scratch sigma1.2 alpha=4 and8 per-time predicted cosine
+  9.80 pose   2.36 base+0.893 a4+0.904 a8+0.913
+ 10.40 pose   9.83 base+0.222 a4+0.505 a8+0.676
+ 10.50 pose   7.74 base+0.262 a4+0.463 a8+0.606
+ 10.60 pose  14.88 base+0.399 a4+0.582 a8+0.696
+ 10.64 pose  15.73 base+0.325 a4+0.520 a8+0.649
+ 10.68 pose  12.01 base+0.182 a4+0.372 a8+0.518
+ 10.70 pose  10.79 base+0.236 a4+0.419 a8+0.555
+ 10.72 pose  14.88 base+0.271 a4+0.451 a8+0.582
+ 10.76 pose  22.25 base+0.350 a4+0.623 a8+0.755
+ 10.80 pose  29.76 base-0.008 a4+0.407 a8+0.660
+ 10.90 pose  69.59 base+0.336 a4+0.540 a8+0.667
+ 11.00 pose 115.93 base+0.123 a4+0.325 a8+0.491
+ 11.20 pose  34.82 base-0.306 a4-0.177 a8-0.034

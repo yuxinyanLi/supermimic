@@ -1,0 +1,44 @@
+
+==== partial per-joint peak torque utilization by window
+joint                         limit  pre[10,10.68] max@t      atOnset[10.68,11.1] max   post[11.1,12] max   early[0,10] max
+Head_pitch                       7  0.192@10.14     0.395@10.72       0.657@11.22       0.164@6.54
+ALeft_Shoulder_Pitch            10  0.634@10.66     0.725@10.68       0.625@11.48       0.635@7.72
+Left_Shoulder_Roll              10  0.515@10.64     0.575@10.90       0.954@11.78       0.483@6.98
+Left_Elbow_Pitch                10  0.384@10.62     0.648@10.72       0.580@11.60       0.638@6.40
+Left_Elbow_Yaw                  10  0.082@10.32     1.000@10.70       1.000@11.56       0.261@5.88
+ARight_Shoulder_Pitch           10  0.635@10.66     0.695@10.68       0.789@11.22       0.894@5.62
+Right_Shoulder_Roll             10  0.201@10.28     0.464@10.72       0.513@11.68       0.535@6.80
+Right_Elbow_Yaw                 10  0.105@10.18     0.179@10.72       0.926@11.66       0.203@6.02
+Left_Hip_Pitch                  45  0.830@10.06     0.684@10.76       1.000@11.68       1.000@6.70
+Left_Hip_Roll                   30  0.556@10.04     0.488@10.86       0.582@11.48       1.000@3.92
+Left_Knee_Pitch                 45  0.805@10.38     0.729@10.70       1.000@11.60       0.748@6.74
+Left_Ankle_Pitch                20  0.813@10.02     0.589@10.72       0.974@11.66       1.000@2.30
+Right_Hip_Pitch                 45  0.520@10.48     1.000@10.92       1.000@11.22       1.000@6.68
+Right_Hip_Roll                  30  0.440@10.64     0.583@11.08       0.645@11.12       1.000@1.02
+Right_Knee_Pitch                45  0.266@10.66     0.956@11.02       1.000@11.82       0.829@6.98
+Right_Ankle_Pitch               20  0.648@10.48     0.567@10.82       0.811@11.24       1.000@2.60
+ actual joint-limit overshoot: steps>1e-4 0 max 0.0 first time None
+ target outside joint range count per max: compute later via arrays
+
+==== scratch per-joint peak torque utilization by window
+joint                         limit  pre[10,10.68] max@t      atOnset[10.68,11.1] max   post[11.1,12] max   early[0,10] max
+Head_pitch                       7  0.229@10.12     0.480@10.78       0.505@11.56       0.161@1.88
+ALeft_Shoulder_Pitch            10  0.639@10.66     0.679@10.68       1.000@11.70       0.664@7.72
+Left_Shoulder_Roll              10  0.317@10.64     0.252@10.92       1.000@11.56       0.239@5.58
+Left_Elbow_Pitch                10  0.361@10.62     0.562@10.72       1.000@11.68       0.659@6.40
+Left_Elbow_Yaw                  10  0.100@10.36     0.717@10.72       1.000@11.56       0.271@0.02
+ARight_Shoulder_Pitch           10  0.535@10.18     0.747@10.72       1.000@11.64       0.882@5.62
+Right_Elbow_Pitch               10  0.163@10.20     0.398@10.74       0.571@11.76       0.584@5.86
+Right_Elbow_Yaw                 10  0.329@10.38     0.935@10.74       0.821@11.62       0.189@0.02
+Left_Hip_Pitch                  45  0.802@10.06     1.000@10.96       1.000@11.38       0.780@3.20
+Left_Hip_Roll                   30  0.544@10.02     0.570@10.98       1.000@11.46       0.999@3.92
+Left_Hip_Yaw                    30  0.905@10.62     0.515@10.68       0.784@11.34       0.758@3.60
+Left_Knee_Pitch                 45  0.797@10.36     1.000@10.88       1.000@11.36       0.608@8.90
+Left_Ankle_Pitch                20  0.899@10.04     0.627@11.04       0.804@11.26       1.000@2.30
+Right_Hip_Pitch                 45  0.536@10.48     0.248@10.80       0.875@11.58       0.529@3.28
+Right_Hip_Roll                  30  0.271@10.64     0.225@10.78       0.542@11.26       0.996@1.02
+Right_Hip_Yaw                   30  0.389@10.42     0.158@11.08       0.700@11.24       0.862@3.60
+Right_Knee_Pitch                45  0.181@10.48     0.242@11.02       0.568@11.50       0.492@9.18
+Right_Ankle_Pitch               20  0.789@10.48     0.059@10.80       0.630@11.22       1.000@2.60
+ actual joint-limit overshoot: steps>1e-4 0 max 0.0 first time None
+ target outside joint range count per max: compute later via arrays

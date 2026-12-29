@@ -1,0 +1,95 @@
+[
+  {
+    "motion": "85_14_v11",
+    "status": "reference_horizon_completed",
+    "control_steps": 1236,
+    "expected_control_steps": 1236,
+    "automatic_resets": 0,
+    "contact_threshold_N": 1.0,
+    "force_confirmed_nonfoot_control_step_fraction": 0.2524271844660194,
+    "minimum_trunk_height_m": 0.2502384567988815,
+    "video_frames": 0,
+    "video": null,
+    "contacts_by_body": {
+      "left_foot_link": {
+        "loaded_control_steps": 880,
+        "peak_normal_force_N": 530.7382114109183,
+        "normal_impulse_Ns": 2276.3589023867253,
+        "foot": true
+      },
+      "right_foot_link": {
+        "loaded_control_steps": 763,
+        "peak_normal_force_N": 1449.3184334981822,
+        "normal_impulse_Ns": 1534.053027969737,
+        "foot": true
+      },
+      "left_hand_link": {
+        "loaded_control_steps": 179,
+        "peak_normal_force_N": 259.81517082893293,
+        "normal_impulse_Ns": 356.21606213484256,
+        "foot": false
+      },
+      "right_hand_link": {
+        "loaded_control_steps": 206,
+        "peak_normal_force_N": 449.55876633389806,
+        "normal_impulse_Ns": 350.9709540556331,
+        "foot": false
+      },
+      "Left_Arm_3": {
+        "loaded_control_steps": 2,
+        "peak_normal_force_N": 226.79275937989757,
+        "normal_impulse_Ns": 2.1310655817433597,
+        "foot": false
+      },
+      "Head_2": {
+        "loaded_control_steps": 5,
+        "peak_normal_force_N": 388.88169144963564,
+        "normal_impulse_Ns": 18.422839146259975,
+        "foot": false
+      }
+    },
+    "success_verified": false,
+    "tracking_csv": "/mnt/data/code_lyxy2/projects/supermimic_k1/diagnostics/control_audit_scratch_20261224_185109_854798/85_14_v11_tracking.csv",
+    "evaluated_control_steps": 1236,
+    "reference_horizon_completed": true,
+    "max_root_position_error_m": 0.2390898397981753,
+    "max_root_orientation_error_deg": 173.24599438759637,
+    "window_metrics": {
+      "0_10s": {
+        "samples": 499,
+        "mean_root_position_error_m": 0.08219554039288683,
+        "mean_root_orientation_error_deg": 3.3230948131257234,
+        "joint_rmse_rad": 0.10574685755841583
+      },
+      "10_18s": {
+        "samples": 400,
+        "mean_root_position_error_m": 0.15000044321969633,
+        "mean_root_orientation_error_deg": 23.000777075943336,
+        "joint_rmse_rad": 0.2730356259926506
+      },
+      "18_19s": {
+        "samples": 50,
+        "mean_root_position_error_m": 0.10369069000420214,
+        "mean_root_orientation_error_deg": 7.638760297607954,
+        "joint_rmse_rad": 0.1356392040801836
+      },
+      "19_22s": {
+        "samples": 150,
+        "mean_root_position_error_m": 0.12360094079861557,
+        "mean_root_orientation_error_deg": 30.23975343232844,
+        "joint_rmse_rad": 0.39019975056410877
+      },
+      "22s_end": {
+        "samples": 137,
+        "mean_root_position_error_m": 0.1339255483837777,
+        "mean_root_orientation_error_deg": 1.6681633387744381,
+        "joint_rmse_rad": 0.06632351097387341
+      }
+    },
+    "first_force_confirmed_nonfoot_contact_s": 10.700000000000001,
+    "mean_root_position_error_m": 0.11576717450850248,
+    "mean_root_orientation_error_deg": 12.949008535007145,
+    "joint_rmse_rad": 0.21988580252571263,
+    "final_trunk_height_m": 0.5112990458635915
+  }
+]

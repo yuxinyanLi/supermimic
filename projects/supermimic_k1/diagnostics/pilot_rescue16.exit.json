@@ -1,0 +1,25 @@
+{
+  "name": "rescue16",
+  "alpha": 16.0,
+  "returncode": 0,
+  "started_unix": 1798120468.8750138,
+  "finished_unix": 1798121688.4824731,
+  "wall_seconds": 1219.607459783554,
+  "log": "/mnt/data/code_lyxy2/projects/supermimic_k1/diagnostics/pilot_rescue16.log",
+  "cmd": [
+    "/mnt/data/code_lyxy2/supermimic_ws/supermimic/.venv/bin/python",
+    "-u",
+    "tools/k1_backflip_rescue_trial1.py",
+    "train",
+    "--gpu",
+    "1",
+    "--init-checkpoint",
+    "runs/backflip_train_20261222_191529_647391/checkpoints/raw_000048000",
+    "--rescue-sigma",
+    "1.6",
+    "--raw-steps",
+    "2000",
+    "--rescue-alpha",
+    "16.0"
+  ]
+}

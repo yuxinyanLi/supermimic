@@ -1,0 +1,137 @@
+{
+  "created_at": "2026-12-16T19:16:34.794919+08:00",
+  "source_model_sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303",
+  "files": [
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/K1_serial.xml",
+      "snapshot": "models/booster_k1/K1_serial.xml",
+      "sha256": "ca24d9c2d11ec0c30827eaa7cd2183f60ff83c6aeca94659f7c482588b329303"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Trunk.STL",
+      "snapshot": "models/booster_k1/meshes/Trunk.STL",
+      "sha256": "6c2fc1adb1d3d23c081b6cebab1a4d1da57adbd726d6e72c143281ba696ddd5d"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Head_1.STL",
+      "snapshot": "models/booster_k1/meshes/Head_1.STL",
+      "sha256": "9ab00ca2c2ae9b27cdd54cdbbe7d9e50b1873f5815163aef5d719beceb445c96"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Head_2.STL",
+      "snapshot": "models/booster_k1/meshes/Head_2.STL",
+      "sha256": "37f25818c86ee6f5c69be6e8bbea670aae46814834f8f74ba460945d2c0e084b"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Arm_1.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Arm_1.STL",
+      "sha256": "e1a6de4b34f17260daa09b81aa3bc115d450787b808190aca286073b45540775"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Arm_2.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Arm_2.STL",
+      "sha256": "b5861bc9f6119baf50f131bbc4f6420867e63c7c1de31792d1e788cac70ad8ae"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Arm_3.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Arm_3.STL",
+      "sha256": "5424bdfedad4e70edc2dab6587bf0062c44489768c6e53ba4c2e58d700267f78"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Arm_4.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Arm_4.STL",
+      "sha256": "e7de1dc79b85b23792eaf8d49688891876f46b4eab7234f2513ae9e241a72b14"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Arm_1.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Arm_1.STL",
+      "sha256": "1dc1518437d0b2de09d7c559d13f620ee4910b985ca0b70cb387f29fad67a7d6"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Arm_2.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Arm_2.STL",
+      "sha256": "2f7f4bf14aac5fdb06974c2336be24b5f5577b069a6e0a36e98a443779bb15cc"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Arm_3.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Arm_3.STL",
+      "sha256": "e3ae9cbd20736f4c3b29b2a455b07d8a59e6c093258d467fc20ecd4dc4b7486d"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Arm_4.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Arm_4.STL",
+      "sha256": "4a70e0006cc89bfeacb9b825821cdf715113b9cf7d267de6fe4b64ad3e5b9aad"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Hip_Pitch.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Hip_Pitch.STL",
+      "sha256": "ca604e643aaf41ec4d05c8a13ff66ce39587f9d80be7268376c2a6368decd55f"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Hip_Roll.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Hip_Roll.STL",
+      "sha256": "aa278205ca751295c3d073ca3ddf682762a66218e6e5f239a22109b1d8f5ecf9"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Hip_Yaw.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Hip_Yaw.STL",
+      "sha256": "2d8ed37c3a7c954937d5e3b462869f93292e4c4b76047fd4667380fedd3d66d2"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Shank.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Shank.STL",
+      "sha256": "0e99f5850ba752492a7d5fa0fb066efae03823cb4020e7e57a38e652a34be85c"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Ankle_Cross.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Ankle_Cross.STL",
+      "sha256": "1798cb3b9721d82c913ce4b0080da9c0eaa69749445bc4a8d6f13dc6a69da232"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Left_Foot.STL",
+      "snapshot": "models/booster_k1/meshes/Left_Foot.STL",
+      "sha256": "8dd6582601ad0679683b2c3cb4253adf630893ac43f3a131c62dd75c3d9d9a74"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Hip_Pitch.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Hip_Pitch.STL",
+      "sha256": "ab6052ca8f6a2ddf75ad536e3daf51024cbd8f6b9fa5ca36a8ac966347d850ac"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Hip_Roll.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Hip_Roll.STL",
+      "sha256": "9655e49b0ae12366eb8dba28dcc9593d63d6ec7a8431d90dc692041c8bb74765"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Hip_Yaw.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Hip_Yaw.STL",
+      "sha256": "dd54f3cd1cdbaead210692a4cd4e131a1b696ceefd9715ab1eb6a8e9f44d88aa"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Shank.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Shank.STL",
+      "sha256": "6a7e831055148894ba623bf8d2eca27f2cef32e324819566c39e33cb12c0b4f9"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Ankle_Cross.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Ankle_Cross.STL",
+      "sha256": "fd59798e9b4b55661372b601db3dbec9ef5567256b631c3d679a2e3446638256"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/assets/booster_k1/meshes/Right_Foot.STL",
+      "snapshot": "models/booster_k1/meshes/Right_Foot.STL",
+      "sha256": "09d148b13607357b9624087f97313ca7629113cc13ea8f31dd11f92aacabd5cb"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/configs/retargeting/smplx_to_k1.json",
+      "snapshot": "configs/smplx_to_k1_pipeline.json",
+      "sha256": "d42f24077143cb2ce53a95e75fc0bce0522a6146d900581f64c33a1512088da3"
+    },
+    {
+      "source": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/third_party/GMR/general_motion_retargeting/ik_configs/smplx_to_k1.json",
+      "snapshot": "configs/smplx_to_k1_gmr_upstream.json",
+      "sha256": "d42f24077143cb2ce53a95e75fc0bce0522a6146d900581f64c33a1512088da3"
+    }
+  ],
+  "scope": "Independent simulation baseline using the existing GMR asset."
+}

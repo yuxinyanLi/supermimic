@@ -1,0 +1,46 @@
+
+==== partial per-joint errors around onset (rad); target=policy target_q, q=actual, ref=motion
+ t=10.60: target-ref RMSE=0.410 q-ref RMSE=0.139 q-target RMSE=0.471
+   target-ref top: Left_Shoulder_Roll:+0.31vs-0.75 ALeft_Shoulder_Pitch:-3.73vs-2.79 ARight_Shoulder_Pitch:-3.39vs-2.49 AAHead_yaw:+1.57vs+0.82 Left_Ankle_Pitch:-0.28vs+0.07
+   actual-ref top: Left_Ankle_Pitch:-0.30vs+0.07 Right_Ankle_Pitch:+0.09vs+0.33 Left_Elbow_Pitch:+1.97vs+2.19 ALeft_Shoulder_Pitch:-2.57vs-2.79 ARight_Shoulder_Pitch:-2.29vs-2.49
+ t=10.64: target-ref RMSE=0.448 q-ref RMSE=0.143 q-target RMSE=0.449
+   target-ref top: Left_Shoulder_Roll:+1.21vs-0.59 Left_Elbow_Pitch:+1.47vs+2.22 Left_Ankle_Pitch:-0.28vs+0.13 AAHead_yaw:+1.30vs+0.92 Right_Hip_Pitch:+1.02vs+0.67
+   actual-ref top: Left_Ankle_Pitch:-0.25vs+0.13 ALeft_Shoulder_Pitch:-2.80vs-3.06 ARight_Shoulder_Pitch:-2.52vs-2.76 Left_Elbow_Pitch:+2.02vs+2.22 Right_Elbow_Yaw:+0.90vs+0.74
+ t=10.68: target-ref RMSE=0.667 q-ref RMSE=0.179 q-target RMSE=0.606
+   target-ref top: Left_Shoulder_Roll:+1.67vs-0.30 ALeft_Shoulder_Pitch:-1.72vs-3.13 ARight_Shoulder_Pitch:-1.69vs-2.90 Left_Elbow_Pitch:+1.11vs+2.18 Right_Hip_Pitch:+1.38vs+0.83
+   actual-ref top: Left_Ankle_Pitch:-0.25vs+0.11 Right_Hip_Pitch:+1.12vs+0.83 Left_Elbow_Yaw:-0.79vs-1.07 ARight_Shoulder_Pitch:-2.64vs-2.90 ALeft_Shoulder_Pitch:-2.89vs-3.13
+ t=10.70: target-ref RMSE=0.804 q-ref RMSE=0.216 q-target RMSE=0.711
+   target-ref top: ALeft_Shoulder_Pitch:-1.14vs-3.07 Left_Shoulder_Roll:+1.76vs-0.14 ARight_Shoulder_Pitch:-1.29vs-2.94 Left_Elbow_Pitch:+0.94vs+2.11 Left_Elbow_Yaw:-0.38vs-1.21
+   actual-ref top: Right_Hip_Pitch:+1.25vs+0.80 ALeft_Shoulder_Pitch:-2.76vs-3.07 Left_Ankle_Pitch:-0.22vs+0.08 Left_Hip_Pitch:+0.93vs+0.64 ARight_Shoulder_Pitch:-2.65vs-2.94
+ t=10.72: target-ref RMSE=0.944 q-ref RMSE=0.287 q-target RMSE=0.819
+   target-ref top: ALeft_Shoulder_Pitch:-0.63vs-2.93 ARight_Shoulder_Pitch:-0.90vs-2.95 Left_Shoulder_Roll:+1.89vs+0.02 Left_Elbow_Yaw:-0.07vs-1.37 Left_Elbow_Pitch:+0.75vs+2.04
+   actual-ref top: Right_Hip_Pitch:+1.37vs+0.69 Left_Hip_Pitch:+1.04vs+0.48 Left_Elbow_Yaw:-0.96vs-1.37 Left_Knee_Pitch:+1.35vs+1.72 ARight_Shoulder_Pitch:-2.60vs-2.95
+ t=10.76: target-ref RMSE=1.154 q-ref RMSE=0.443 q-target RMSE=0.948
+   target-ref top: ALeft_Shoulder_Pitch:+0.13vs-2.62 ARight_Shoulder_Pitch:-0.35vs-2.87 Left_Elbow_Yaw:+0.64vs-1.59 Left_Shoulder_Roll:+1.93vs+0.22 Left_Elbow_Pitch:+0.34vs+1.82
+   actual-ref top: Right_Hip_Pitch:+1.58vs+0.50 Left_Hip_Pitch:+1.12vs+0.19 Left_Elbow_Yaw:-0.80vs-1.59 Left_Knee_Pitch:+1.11vs+1.83 ARight_Shoulder_Pitch:-2.48vs-2.87
+ t=10.80: target-ref RMSE=1.269 q-ref RMSE=0.546 q-target RMSE=0.970
+   target-ref top: ALeft_Shoulder_Pitch:+0.69vs-2.36 Left_Elbow_Yaw:+1.21vs-1.60 ARight_Shoulder_Pitch:+0.10vs-2.70 Left_Elbow_Pitch:+0.08vs+1.63 Left_Shoulder_Roll:+1.38vs+0.11
+   actual-ref top: Right_Hip_Pitch:+1.71vs+0.46 Left_Elbow_Yaw:-0.51vs-1.60 Left_Hip_Pitch:+0.93vs-0.12 Left_Knee_Pitch:+0.90vs+1.82 Right_Hip_Roll:+0.27vs-0.33
+
+==== scratch per-joint errors around onset (rad); target=policy target_q, q=actual, ref=motion
+ t=10.60: target-ref RMSE=0.439 q-ref RMSE=0.141 q-target RMSE=0.485
+   target-ref top: ARight_Shoulder_Pitch:-3.79vs-2.49 Left_Shoulder_Roll:+0.09vs-0.75 AAHead_yaw:+1.52vs+0.82 ALeft_Shoulder_Pitch:-3.47vs-2.79 Left_Ankle_Pitch:-0.52vs+0.07
+   actual-ref top: Left_Ankle_Pitch:-0.26vs+0.07 Left_Elbow_Pitch:+1.96vs+2.19 Left_Ankle_Roll:-0.09vs-0.32 AAHead_yaw:+0.59vs+0.82 ALeft_Shoulder_Pitch:-2.58vs-2.79
+ t=10.64: target-ref RMSE=0.404 q-ref RMSE=0.145 q-target RMSE=0.392
+   target-ref top: Left_Shoulder_Roll:+0.59vs-0.59 Left_Elbow_Pitch:+1.54vs+2.22 Left_Ankle_Pitch:-0.49vs+0.13 Right_Elbow_Pitch:+0.44vs+1.00 ARight_Shoulder_Pitch:-3.28vs-2.76
+   actual-ref top: Left_Ankle_Pitch:-0.19vs+0.13 Left_Knee_Pitch:+1.29vs+1.54 ALeft_Shoulder_Pitch:-2.81vs-3.06 AAHead_yaw:+0.71vs+0.92 Left_Elbow_Pitch:+2.02vs+2.22
+ t=10.68: target-ref RMSE=0.505 q-ref RMSE=0.200 q-target RMSE=0.415
+   target-ref top: ALeft_Shoulder_Pitch:-1.83vs-3.13 Left_Elbow_Pitch:+1.18vs+2.18 Right_Elbow_Pitch:+0.24vs+1.08 Left_Shoulder_Roll:+0.46vs-0.30 Left_Ankle_Pitch:-0.49vs+0.11
+   actual-ref top: Left_Knee_Pitch:+1.18vs+1.56 Left_Shoulder_Roll:-0.61vs-0.30 Left_Ankle_Pitch:-0.20vs+0.11 Left_Hip_Yaw:-0.27vs+0.02 Left_Hip_Pitch:+0.99vs+0.71
+ t=10.70: target-ref RMSE=0.600 q-ref RMSE=0.256 q-target RMSE=0.485
+   target-ref top: ALeft_Shoulder_Pitch:-1.40vs-3.07 Left_Elbow_Pitch:+1.04vs+2.11 ARight_Shoulder_Pitch:-1.95vs-2.94 Right_Elbow_Pitch:+0.18vs+1.14 Left_Hip_Pitch:+1.35vs+0.64
+   actual-ref top: Left_Knee_Pitch:+1.17vs+1.66 Left_Hip_Pitch:+1.11vs+0.64 Left_Shoulder_Roll:-0.57vs-0.14 Left_Hip_Yaw:-0.34vs+0.08 Left_Elbow_Yaw:-0.83vs-1.21
+ t=10.72: target-ref RMSE=0.706 q-ref RMSE=0.315 q-target RMSE=0.560
+   target-ref top: ALeft_Shoulder_Pitch:-1.00vs-2.93 ARight_Shoulder_Pitch:-1.44vs-2.95 Left_Elbow_Pitch:+0.95vs+2.04 Left_Hip_Pitch:+1.48vs+0.48 Right_Elbow_Pitch:+0.17vs+1.17
+   actual-ref top: Left_Hip_Pitch:+1.19vs+0.48 Left_Shoulder_Roll:-0.53vs+0.02 Left_Knee_Pitch:+1.19vs+1.72 Left_Hip_Yaw:-0.39vs+0.07 Left_Elbow_Yaw:-0.96vs-1.37
+ t=10.76: target-ref RMSE=0.945 q-ref RMSE=0.466 q-target RMSE=0.694
+   target-ref top: ARight_Shoulder_Pitch:-0.26vs-2.87 ALeft_Shoulder_Pitch:-0.26vs-2.62 Left_Hip_Pitch:+1.71vs+0.19 Right_Shoulder_Roll:+0.71vs+1.74 Right_Elbow_Pitch:+0.28vs+1.27
+   actual-ref top: Left_Hip_Pitch:+1.42vs+0.19 Left_Shoulder_Roll:-0.55vs+0.22 Right_Elbow_Yaw:+1.20vs+0.60 Left_Elbow_Yaw:-1.02vs-1.59 Left_Hip_Yaw:-0.40vs+0.17
+ t=10.80: target-ref RMSE=1.124 q-ref RMSE=0.576 q-target RMSE=0.798
+   target-ref top: ARight_Shoulder_Pitch:+0.72vs-2.70 ALeft_Shoulder_Pitch:+0.24vs-2.36 Left_Hip_Pitch:+1.81vs-0.12 Right_Shoulder_Roll:+0.61vs+1.71 Right_Elbow_Pitch:+0.36vs+1.34
+   actual-ref top: Left_Hip_Pitch:+1.73vs-0.12 Right_Elbow_Yaw:+1.23vs+0.53 Left_Shoulder_Roll:-0.56vs+0.11 Left_Elbow_Yaw:-0.97vs-1.60 Left_Hip_Yaw:-0.29vs+0.31

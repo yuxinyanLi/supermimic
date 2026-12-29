@@ -1,0 +1,30 @@
+
+== partial sigma=1.2 alpha values: extra gradient strength
+  9.80 pose   2.26 N= 10.11 M=  0.12 M/N=0.012 baseCos=+0.467 extraCos=+1.000 candCos(a1)=+0.476 normRatio=1.006
+ 10.40 pose   6.68 N= 18.23 M=  0.39 M/N=0.021 baseCos=+0.619 extraCos=+0.686 candCos(a1)=+0.633 normRatio=1.002
+ 10.50 pose   6.80 N=  8.56 M=  0.34 M/N=0.039 baseCos=-0.137 extraCos=+0.892 candCos(a1)=-0.102 normRatio=0.996
+ 10.60 pose  11.30 N=  9.41 M=  0.28 M/N=0.030 baseCos=-0.253 extraCos=+0.784 candCos(a1)=-0.231 normRatio=0.996
+ 10.64 pose  12.46 N=  7.48 M=  0.26 M/N=0.035 baseCos=-0.331 extraCos=+0.639 candCos(a1)=-0.310 normRatio=0.994
+ 10.68 pose  10.49 N=  7.14 M=  0.27 M/N=0.038 baseCos=-0.143 extraCos=+0.750 candCos(a1)=-0.115 normRatio=0.992
+ 10.70 pose  13.21 N=  7.34 M=  0.27 M/N=0.036 baseCos=-0.125 extraCos=+0.805 candCos(a1)=-0.096 normRatio=0.994
+ 10.72 pose  22.72 N=  8.23 M=  0.23 M/N=0.028 baseCos=-0.098 extraCos=+0.657 candCos(a1)=-0.080 normRatio=0.998
+ 10.76 pose  38.48 N=  6.65 M=  0.20 M/N=0.030 baseCos=-0.167 extraCos=+0.726 candCos(a1)=-0.146 normRatio=0.994
+ 10.80 pose  51.23 N=  5.73 M=  0.18 M/N=0.032 baseCos=-0.156 extraCos=+0.704 candCos(a1)=-0.134 normRatio=0.995
+ 10.90 pose  94.12 N=  6.36 M=  0.18 M/N=0.029 baseCos=-0.128 extraCos=+0.751 candCos(a1)=-0.107 normRatio=0.996
+ 11.00 pose 129.41 N=  8.55 M=  0.19 M/N=0.022 baseCos=+0.069 extraCos=+0.666 candCos(a1)=+0.083 normRatio=1.002
+ 11.20 pose  13.31 N=  8.00 M=  0.33 M/N=0.041 baseCos=-0.036 extraCos=+0.915 candCos(a1)=+0.001 normRatio=0.998
+
+== scratch sigma=1.2 alpha values: extra gradient strength
+  9.80 pose   2.36 N= 20.53 M=  0.29 M/N=0.014 baseCos=+0.893 extraCos=+1.000 candCos(a1)=+0.896 normRatio=1.013
+ 10.40 pose   9.83 N=  6.54 M=  0.62 M/N=0.095 baseCos=+0.222 extraCos=+0.940 candCos(a1)=+0.304 normRatio=1.025
+ 10.50 pose   7.74 N=  9.10 M=  0.61 M/N=0.067 baseCos=+0.262 extraCos=+0.927 candCos(a1)=+0.317 normRatio=1.019
+ 10.60 pose  14.88 N=  8.57 M=  0.64 M/N=0.074 baseCos=+0.399 extraCos=+0.939 candCos(a1)=+0.453 normRatio=1.036
+ 10.64 pose  15.73 N=  8.23 M=  0.59 M/N=0.072 baseCos=+0.325 extraCos=+0.929 candCos(a1)=+0.381 normRatio=1.029
+ 10.68 pose  12.01 N=  8.80 M=  0.52 M/N=0.059 baseCos=+0.182 extraCos=+0.922 candCos(a1)=+0.233 normRatio=1.013
+ 10.70 pose  10.79 N=  8.94 M=  0.53 M/N=0.059 baseCos=+0.236 extraCos=+0.918 candCos(a1)=+0.286 normRatio=1.017
+ 10.72 pose  14.88 N=  8.23 M=  0.51 M/N=0.062 baseCos=+0.271 extraCos=+0.888 candCos(a1)=+0.320 normRatio=1.017
+ 10.76 pose  22.25 N=  4.78 M=  0.56 M/N=0.116 baseCos=+0.350 extraCos=+0.914 candCos(a1)=+0.436 normRatio=1.047
+ 10.80 pose  29.76 N=  4.78 M=  0.57 M/N=0.119 baseCos=-0.008 extraCos=+0.955 candCos(a1)=+0.106 normRatio=1.005
+ 10.90 pose  69.59 N=  6.39 M=  0.50 M/N=0.078 baseCos=+0.336 extraCos=+0.900 candCos(a1)=+0.395 normRatio=1.029
+ 11.00 pose 115.93 N=  7.28 M=  0.45 M/N=0.061 baseCos=+0.123 extraCos=+0.865 candCos(a1)=+0.175 normRatio=1.002
+ 11.20 pose  34.82 N=  8.08 M=  0.32 M/N=0.040 baseCos=-0.306 extraCos=+0.855 candCos(a1)=-0.276 normRatio=0.986

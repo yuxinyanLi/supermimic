@@ -1,0 +1,63 @@
+{
+  "group": "partial",
+  "checkpoint": "/mnt/data/code_lyxy2/projects/supermimic_k1/runs/backflip_train_20261222_191529_647391/checkpoints/raw_000048000",
+  "checkpoint_raw": 48000,
+  "reference": {
+    "label": "85_14_v11",
+    "path": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11/reference/cmu85_14_K1_50fps.npz",
+    "sha256": "558cd2f0870d9014fb0d2999d2518bac3ff99ccccbfabbc50264c89381d1d02a",
+    "frames": 1237,
+    "fps": 50
+  },
+  "viewer": "viser",
+  "hardware": {
+    "physical_index": 2,
+    "uuid": "GPU-1a485e51-efe2-2c6c-0a77-81cf8832f1d9",
+    "free_MiB": 48521.0
+  },
+  "control_dt": 0.02,
+  "episode_length_s": 1000000000.0,
+  "sampling_mode": "start",
+  "observation_noise": false,
+  "environment_mode": "audited K1 env_cfg(play=True); upstream play-mode events retained",
+  "weights": {
+    "actor.pt": "85ae461be199a3c8be54bba0d0c6a83f9951ea8eb9f7af6a26c4dd88dbd53e0a",
+    "world_model.pt": "a073fb90c2db07d2597d1f5a087839277cd1f6a3f96004d3e560eedc2a94e355"
+  },
+  "training_contract": {
+    "entrypoint_sha256": "192cb35290e8debfbafe386a46c18f47ae1b6df31ddda43ec92bee7021932206",
+    "adapter_sha256": "7d497eb96899ecf744649a3da6a86cb5fdff221edcd5ba0ea832db5eb8720fb5",
+    "project": "/mnt/data/code_lyxy2/projects/supermimic_k1",
+    "workspace": "/mnt/data/code_lyxy2/supermimic_ws",
+    "gmr": "/mnt/data/GMR_Motion_Pipeline_full_lyxy",
+    "baseline": "/mnt/data/code_lyxy2/supermimic_ws/supermimic/logs/lafan40_retrains/20261211_092634_562598",
+    "init_mode": "partial",
+    "transfer_policy": "partial_hidden_v1",
+    "seed": 0,
+    "k1_config_sha256": "a3b17c1c37462bc7e3b8dba3de947f5ff086e9e8dc244b530644acce2b29771e",
+    "k1_snapshot_manifest_sha256": "b1392d3ad68ea15635b8a50c822e79b99efad1463abd06451906097954ef4d26",
+    "source_tree_sha256": {
+      "supermimic": "dbdba36107a86fb79a35b96e437c6a83048313b76e1aa08a5189263fe2a6af7c",
+      "mjlab_research": "cd854ce680458aa56c8497238a379ae03ca37d895996f209681db56cede0c8fb"
+    },
+    "source_weights": {
+      "actor.pt": "66916e36eb90603a1f1683c049ac0b406411d300f00a16834c6ec7fd6ebf900a",
+      "world_model.pt": "d2823919a6fb144fca341e5ce69414bb5fddecb12e8d3ef7d92f9fd20be486cf"
+    },
+    "references": [
+      [
+        "90_19_v16",
+        "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_preserve_merge_v16/reference/cmu90_19_K1_50fps.npz",
+        "5e265b710315c7a2e3b5bb6c307e2dcf062569795b83e09cae2ebc3d35e20d3b",
+        433
+      ],
+      [
+        "85_14_v11",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11/reference/cmu85_14_K1_50fps.npz",
+        "558cd2f0870d9014fb0d2999d2518bac3ff99ccccbfabbc50264c89381d1d02a",
+        1237
+      ]
+    ]
+  },
+  "limits": "Interactive native Play; environment/viewer can reset after failure or motion end. This is not a no-reset completion-rate evaluation."
+}

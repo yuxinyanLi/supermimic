@@ -1,0 +1,91 @@
+{
+  "group": "partial",
+  "checkpoint_raw": 48000,
+  "reference": {
+    "label": "85_14_v11",
+    "path": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11/reference/cmu85_14_K1_50fps.npz",
+    "sha256": "558cd2f0870d9014fb0d2999d2518bac3ff99ccccbfabbc50264c89381d1d02a",
+    "frames": 1237,
+    "fps": 50
+  },
+  "hardware": {
+    "physical_index": 1,
+    "uuid": "GPU-3a8619e1-7783-76e8-4157-68badaf50af6",
+    "free_MiB": 48507.0
+  },
+  "requested_times_s": [
+    4,
+    8,
+    10,
+    10.5,
+    11,
+    12,
+    15,
+    18,
+    21
+  ],
+  "sensor_noise": "training",
+  "policy_cfg": {
+    "lr": 0.0002,
+    "num_batches": 1,
+    "batch_size": 4096,
+    "horizon": 32,
+    "gamma": 0.99,
+    "survival_masking": true,
+    "beta2": 0.95,
+    "grad_clip_value": 0.1,
+    "lam": 0.95
+  },
+  "wide_std_counterfactual": 0.8,
+  "training_contract": {
+    "entrypoint_sha256": "192cb35290e8debfbafe386a46c18f47ae1b6df31ddda43ec92bee7021932206",
+    "adapter_sha256": "7d497eb96899ecf744649a3da6a86cb5fdff221edcd5ba0ea832db5eb8720fb5",
+    "project": "/mnt/data/code_lyxy2/projects/supermimic_k1",
+    "workspace": "/mnt/data/code_lyxy2/supermimic_ws",
+    "gmr": "/mnt/data/GMR_Motion_Pipeline_full_lyxy",
+    "baseline": "/mnt/data/code_lyxy2/supermimic_ws/supermimic/logs/lafan40_retrains/20261211_092634_562598",
+    "init_mode": "partial",
+    "transfer_policy": "partial_hidden_v1",
+    "seed": 0,
+    "k1_config_sha256": "a3b17c1c37462bc7e3b8dba3de947f5ff086e9e8dc244b530644acce2b29771e",
+    "k1_snapshot_manifest_sha256": "b1392d3ad68ea15635b8a50c822e79b99efad1463abd06451906097954ef4d26",
+    "source_tree_sha256": {
+      "supermimic": "dbdba36107a86fb79a35b96e437c6a83048313b76e1aa08a5189263fe2a6af7c",
+      "mjlab_research": "cd854ce680458aa56c8497238a379ae03ca37d895996f209681db56cede0c8fb"
+    },
+    "source_weights": {
+      "actor.pt": "66916e36eb90603a1f1683c049ac0b406411d300f00a16834c6ec7fd6ebf900a",
+      "world_model.pt": "d2823919a6fb144fca341e5ce69414bb5fddecb12e8d3ef7d92f9fd20be486cf"
+    },
+    "references": [
+      [
+        "90_19_v16",
+        "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_preserve_merge_v16/reference/cmu90_19_K1_50fps.npz",
+        "5e265b710315c7a2e3b5bb6c307e2dcf062569795b83e09cae2ebc3d35e20d3b",
+        433
+      ],
+      [
+        "85_14_v11",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11/reference/cmu85_14_K1_50fps.npz",
+        "558cd2f0870d9014fb0d2999d2518bac3ff99ccccbfabbc50264c89381d1d02a",
+        1237
+      ]
+    ]
+  },
+  "source_sha256": "2c409e10ec3260191cd35870856a8fb7647d2b3f2b19536b49c456651317e027",
+  "weight_sha256": {
+    "actor.pt": "85ae461be199a3c8be54bba0d0c6a83f9951ea8eb9f7af6a26c4dd88dbd53e0a",
+    "world_model.pt": "a073fb90c2db07d2597d1f5a087839277cd1f6a3f96004d3e560eedc2a94e355",
+    "critic.pt": "491aede8445e36794db9529f7b3d5c1fa5d78e46c8a60cf6057dc617a2a0e813"
+  },
+  "limitations": [
+    "One native rollout from frame zero, not the original 8192-env training replay distribution.",
+    "Each gradient probe has one start state, not a 4096-start training minibatch.",
+    "Gradients use the learned model; simulator gradients and model-Jacobian correctness are not established.",
+    "A root-error correction cosine is a diagnostic proxy, not overall task success.",
+    "Wider rewards use identical imagined states; no retraining benefit is established.",
+    "Reports gradients and clipping, not Adam/Muon updates: optimizer states were not saved.",
+    "Checkpoint normalizers stay frozen, even while the motion actor is in training mode.",
+    "Startup domain randomization is retained; compare groups with the same settings."
+  ]
+}

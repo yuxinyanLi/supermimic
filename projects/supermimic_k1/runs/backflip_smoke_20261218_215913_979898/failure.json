@@ -1,0 +1,8 @@
+{
+  "raw_steps_completed": 0,
+  "policy_update_calls": 0,
+  "world_model_update_calls": 0,
+  "raw_steps_budget": 16,
+  "log_blocks_written": 0,
+  "error": "1 validation error for Settings\ndisable_stats\n  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]\n    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden"
+}

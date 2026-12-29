@@ -1,0 +1,168 @@
+{
+  "contract": {
+    "entrypoint_sha256": "3601120ba0d7126fb0c9b407c6c434b44976ef71ddd70fee1da43f8da62a8178",
+    "adapter_sha256": "7d497eb96899ecf744649a3da6a86cb5fdff221edcd5ba0ea832db5eb8720fb5",
+    "project": "/mnt/data/code_lyxy2/projects/supermimic_k1",
+    "workspace": "/mnt/data/code_lyxy2/supermimic_ws",
+    "gmr": "/mnt/data/GMR_Motion_Pipeline_full_lyxy",
+    "baseline": "/mnt/data/code_lyxy2/supermimic_ws/supermimic/logs/lafan40_retrains/20261211_092634_562598",
+    "init_mode": "partial",
+    "transfer_policy": "partial_hidden_v1",
+    "init_checkpoint": "/mnt/data/code_lyxy2/projects/supermimic_k1/runs/backflip_train_20261222_191529_647391/checkpoints/raw_000048000",
+    "rescue_sigma": 1.6,
+    "rescue_alpha": 16.0,
+    "seed": 0,
+    "k1_config_sha256": "a3b17c1c37462bc7e3b8dba3de947f5ff086e9e8dc244b530644acce2b29771e",
+    "k1_snapshot_manifest_sha256": "b1392d3ad68ea15635b8a50c822e79b99efad1463abd06451906097954ef4d26",
+    "source_tree_sha256": {
+      "supermimic": "dbdba36107a86fb79a35b96e437c6a83048313b76e1aa08a5189263fe2a6af7c",
+      "mjlab_research": "cd854ce680458aa56c8497238a379ae03ca37d895996f209681db56cede0c8fb"
+    },
+    "source_weights": {
+      "actor.pt": "66916e36eb90603a1f1683c049ac0b406411d300f00a16834c6ec7fd6ebf900a",
+      "world_model.pt": "d2823919a6fb144fca341e5ce69414bb5fddecb12e8d3ef7d92f9fd20be486cf"
+    },
+    "references": [
+      [
+        "90_19_v16",
+        "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_preserve_merge_v16/reference/cmu90_19_K1_50fps.npz",
+        "5e265b710315c7a2e3b5bb6c307e2dcf062569795b83e09cae2ebc3d35e20d3b",
+        433
+      ],
+      [
+        "85_14_v11",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11/reference/cmu85_14_K1_50fps.npz",
+        "558cd2f0870d9014fb0d2999d2518bac3ff99ccccbfabbc50264c89381d1d02a",
+        1237
+      ]
+    ]
+  },
+  "hardware": {
+    "physical_index": 1,
+    "uuid": "GPU-3a8619e1-7783-76e8-4157-68badaf50af6",
+    "free_MiB": 48507.0
+  },
+  "references": [
+    {
+      "label": "90_19_v16",
+      "path": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_preserve_merge_v16/reference/cmu90_19_K1_50fps.npz",
+      "sha256": "5e265b710315c7a2e3b5bb6c307e2dcf062569795b83e09cae2ebc3d35e20d3b",
+      "frames": 433,
+      "fps": 50
+    },
+    {
+      "label": "85_14_v11",
+      "path": "/mnt/data/GMR_Motion_Pipeline_full_lyxy/projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261221_k1_85_foot_anchor_v11/reference/cmu85_14_K1_50fps.npz",
+      "sha256": "558cd2f0870d9014fb0d2999d2518bac3ff99ccccbfabbc50264c89381d1d02a",
+      "frames": 1237,
+      "fps": 50
+    }
+  ],
+  "baseline_path": "/mnt/data/code_lyxy2/supermimic_ws/supermimic/logs/lafan40_retrains/20261211_092634_562598",
+  "runner_cfg": {
+    "wandb_project": "supermimic_lyxy",
+    "run_name": "k1_backflip_partial_backflip_train_20261224_215436_776260",
+    "wandb_run_path": null,
+    "headless": true,
+    "buffer_size": 1000,
+    "representation": "gencoord",
+    "actor_obs": "proprio",
+    "log_interval": 10,
+    "save_interval": 4000,
+    "history_length": 10,
+    "termination_softness": 0.05,
+    "dynamics_hidden_dims": [
+      2048,
+      2048,
+      2048
+    ],
+    "wm": {
+      "lr": 0.0002,
+      "num_batches": 10,
+      "batch_size": 2048,
+      "horizon": 8,
+      "nominal_error_root_pose_pos": 0.01,
+      "nominal_error_root_pose_ori": 0.02,
+      "nominal_error_joint_pos": 0.1,
+      "nominal_error_joint_vel": 3.14,
+      "nominal_error_body_pos": 0.05,
+      "nominal_error_body_rot": 0.1,
+      "nominal_error_body_vel": 1.0,
+      "nominal_error_body_avel": 3.14
+    },
+    "max_iterations": 2000,
+    "replay_ratio": 16,
+    "latent_dim": 32,
+    "actor_hidden_dims": [
+      2048,
+      1024,
+      512,
+      256
+    ],
+    "critic_hidden_dims": [
+      256,
+      128
+    ],
+    "latent_bc_weight": 0.1,
+    "tasks": {
+      "velocity": {
+        "lin_vel_x_range": [
+          -1.5,
+          1.5
+        ],
+        "lin_vel_y_range": [
+          -0.5,
+          0.5
+        ],
+        "ang_vel_z_range": [
+          -3.14,
+          3.14
+        ],
+        "window_frames": 25,
+        "command_noise": [
+          0.5,
+          0.5,
+          0.785
+        ]
+      }
+    },
+    "slot_mix": {
+      "motion": 1.0,
+      "velocity": 0.0
+    },
+    "policy": {
+      "lr": 0.0002,
+      "num_batches": 1,
+      "batch_size": 4096,
+      "horizon": 32,
+      "gamma": 0.99,
+      "survival_masking": true,
+      "beta2": 0.95,
+      "grad_clip_value": 0.1,
+      "lam": 0.95
+    },
+    "sampling_mode": "return",
+    "return_sampler": {
+      "gamma": 0.99,
+      "horizon": 20,
+      "memory": 256,
+      "steepness": 25.0,
+      "explore": 0.5,
+      "keep": 0.1
+    }
+  },
+  "seed": 0,
+  "num_envs": 8192,
+  "raw_steps_budget": 2000,
+  "algorithm": "Pinned official learners, Ratio and ReturnSampler",
+  "initial_checkpoint": "/mnt/data/code_lyxy2/projects/supermimic_k1/runs/backflip_train_20261222_191529_647391/checkpoints/raw_000048000",
+  "optimizer_replay_sampler": "fresh_restart",
+  "rescue": {
+    "sigma": 1.6,
+    "alpha": 16.0,
+    "extra_root_peak_weight": 8.0,
+    "formula": "extra_wm_reward = dt * 0.5 * alpha * exp(-root_ori_err_sq / sigma^2)"
+  },
+  "loop_io": "Local retained weight checkpoints and offline W&B, no API artifact pruning",
+  "limitation": "Partial hidden-layer warm start; not whole-network same-body E2. Benefit unverified."
+}

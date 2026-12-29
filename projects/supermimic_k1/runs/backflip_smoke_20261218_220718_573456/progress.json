@@ -1,0 +1,46 @@
+{
+  "raw_steps_completed": 16,
+  "policy_update_calls": 18,
+  "world_model_update_calls": 18,
+  "raw_steps_budget": 16,
+  "log_blocks_written": 3,
+  "completed_budget": true,
+  "stop_requested": false,
+  "convergence_verified": false,
+  "contract": {
+    "entrypoint_sha256": "c7d46b5fe29e16f5bd70afdb3457cd0cc6cce12b2fdd0fdd235722d2ed577221",
+    "adapter_sha256": "7d497eb96899ecf744649a3da6a86cb5fdff221edcd5ba0ea832db5eb8720fb5",
+    "project": "/mnt/data/code_lyxy2/projects/supermimic_k1",
+    "workspace": "/mnt/data/code_lyxy2/supermimic_ws",
+    "gmr": "/mnt/data/GMR_Motion_Pipeline_full_lyxy",
+    "baseline": "/mnt/data/code_lyxy2/supermimic_ws/supermimic/logs/lafan40_retrains/20261211_092634_562598",
+    "init_mode": "partial",
+    "transfer_policy": "partial_hidden_v1",
+    "seed": 0,
+    "k1_config_sha256": "a3b17c1c37462bc7e3b8dba3de947f5ff086e9e8dc244b530644acce2b29771e",
+    "k1_snapshot_manifest_sha256": "b1392d3ad68ea15635b8a50c822e79b99efad1463abd06451906097954ef4d26",
+    "source_tree_sha256": {
+      "supermimic": "dbdba36107a86fb79a35b96e437c6a83048313b76e1aa08a5189263fe2a6af7c",
+      "mjlab_research": "cd854ce680458aa56c8497238a379ae03ca37d895996f209681db56cede0c8fb"
+    },
+    "source_weights": {
+      "actor.pt": "66916e36eb90603a1f1683c049ac0b406411d300f00a16834c6ec7fd6ebf900a",
+      "world_model.pt": "d2823919a6fb144fca341e5ce69414bb5fddecb12e8d3ef7d92f9fd20be486cf"
+    },
+    "references": [
+      [
+        "90_19_v16",
+        "projects/01_run_up_backflip/outputs/booster_k1/cmu_90_19/run_20261218_k1_preserve_merge_v16/reference/cmu90_19_K1_50fps.npz",
+        "5e265b710315c7a2e3b5bb6c307e2dcf062569795b83e09cae2ebc3d35e20d3b",
+        433
+      ],
+      [
+        "85_14_v4",
+        "projects/06_multiple_backflips/outputs/booster_k1/cmu_85_14/run_20261218_k1_85_balanced_final_v4/reference/cmu85_14_K1_50fps.npz",
+        "0207a7255d77dd80dd92f00a06d4b8c7b2073247b492eed710c57b3ee986358a",
+        1237
+      ]
+    ]
+  },
+  "note": "Budget/interface verification is not full-motion performance or hardware validation."
+}
